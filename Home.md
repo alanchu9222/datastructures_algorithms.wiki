@@ -7,10 +7,7 @@
 *
 *
 ## Javascript Problem Types
-* 
-*
-*
-*
-*
-*
-*
+* Strings (Section 2)
+* Trees and Graphs (Section 7)
+* Queues and Lists (Section 5)
+* Dynamic Programming (Section 3)
