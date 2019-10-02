@@ -11,4 +11,8 @@ app.listen(3000, () => {
 });
 ```
 * npm init
+```
+Package name : hello-docker
+Entry point : App.js
+```
 * npm install express
