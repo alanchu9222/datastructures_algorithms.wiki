@@ -16,3 +16,10 @@ Package name : hello-docker
 Entry point : App.js
 ```
 * npm install express
+* package.json: add start script
+```
+  "scripts": {
+    "start": "node App.js"
+  },
+
+```
