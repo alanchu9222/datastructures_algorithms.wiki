@@ -1,8 +1,8 @@
 * Create folder hello-world-docker
 * Create file app.js
 ```
-const express = require("express");
-const app = express;
+const express = require('express');
+const app = express();
 app.get("/", (req, res) => {
   res.send("hello world");
 });
