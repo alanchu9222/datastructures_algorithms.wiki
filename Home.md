@@ -1,5 +1,10 @@
 # Welcome to the datastructures_algorithms wiki!
-## Useful Javascript Data Structures
+## Useful Javascript Problem Solution Set One
+* [Strings and Arrays](https://github.com/alanchu9222/datastructures_algorithms/wiki/StringsArrays)
+* [Trees and Graphs](https://github.com/alanchu9222/datastructures_algorithms/wiki/TreesGraphs)
+* [DP and Recursion](https://github.com/alanchu9222/datastructures_algorithms/wiki/DP_Recursion)
+
+## Useful Javascript Patterns
 * [Hash Map](https://github.com/alanchu9222/datastructures_algorithms/wiki/HashMap)
 *
 *
@@ -10,5 +15,10 @@
 * Strings (Section 2) and Arrays (Section 8)
 * Trees and Graphs (Section 7)
 * Dynamic Programming/Recursion (Section 3)
-# Hello World Templates
+# Programming Drills
 * [Hello World Docker](https://github.com/alanchu9222/datastructures_algorithms/wiki/HelloWorldDocker)
+* [MERN Todo List](https://github.com/alanchu9222/datastructures_algorithms/wiki/MernTodo)
+* [Create form layout](https://github.com/alanchu9222/datastructures_algorithms/wiki/CreateFormLayout)
+* [MiniReduxApp](https://github.com/alanchu9222/datastructures_algorithms/wiki/MiniReduxApp)
+* [MiniTodoApp](https://github.com/alanchu9222/datastructures_algorithms/wiki/MiniTodoApp)
+
