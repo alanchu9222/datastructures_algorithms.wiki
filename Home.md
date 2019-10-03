@@ -21,4 +21,11 @@
 * [Create form layout](https://github.com/alanchu9222/datastructures_algorithms/wiki/CreateFormLayout)
 * [MiniReduxApp](https://github.com/alanchu9222/datastructures_algorithms/wiki/MiniReduxApp)
 * [MiniTodoApp](https://github.com/alanchu9222/datastructures_algorithms/wiki/MiniTodoApp)
-
+# Training Projects Directory
+* grid-07-form-inputs: Unsplash API, Semantic UI, CSS feature: grid-row-end
+*
+*
+*
+*
+*
+*
