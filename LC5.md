@@ -3,7 +3,7 @@
 # Strategy Brute Force
 * Use nested loop to check all combinations of strings for a palindrome : cost = O^2(n) 
 * Use a loop to check a given string to determine if its a palindrome
-* Total cost = O^3(n)
+* Total cost = O(n^3)
 ```
 E.g. BANANARAMA
 --------------------------------
