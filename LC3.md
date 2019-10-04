@@ -27,6 +27,7 @@ BANA-NAR-AMA  (l=3)
 BANANA-RAM-A  (l=3)
 BANANARA-MA-  (l=3)
 ```
+4. Optimized total cost = O(n)
 ## Brute Force
 ```
 // Given a string, return the length of the longest substring without
