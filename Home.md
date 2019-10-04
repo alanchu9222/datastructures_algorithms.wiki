@@ -46,6 +46,9 @@ const palindrome = (s, i, j) => {
 * [Trees and Graphs](https://github.com/alanchu9222/datastructures_algorithms/wiki/TreesGraphs)
 * [DP and Recursion](https://github.com/alanchu9222/datastructures_algorithms/wiki/DP_Recursion)
 
+## Optimization Techniques
+* Reuse the original data with start and end pointers (instead of replicating it with an array or map) - for space optimization
+
 ## Useful Javascript Patterns
 * [Pattern Hash Map](https://github.com/alanchu9222/datastructures_algorithms/wiki/Pattern_HashMap)
 * [Pattern Function within Function](https://github.com/alanchu9222/datastructures_algorithms/wiki/Pattern_Currying)
