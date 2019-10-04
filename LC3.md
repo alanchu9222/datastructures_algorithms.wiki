@@ -3,8 +3,8 @@
 ## Brute force method: 
 1. The string is iterated one character at a time - cost = O(n)
 2. For each step, check all strings possible i.e. word(i, i+1...n), word(i+1, i+2...n), word(i+2, i+3...n), ...
-cost = O^2(n)
-* Brute force total cost = O^3(n)
+cost = O(n^2)
+* Brute force total cost = O(n^3)
 
 ## Sliding window method: 
 1. The iterator steps through the characters one by one, building up a sliding window 
