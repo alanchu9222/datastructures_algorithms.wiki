@@ -17,6 +17,7 @@
       subStart = sub[s[i]] + 1;
     } 
 ```
+
 ## Test for Edge Case
 * Example LC5: the helper function returns "" on (i===j) unless explicitly specified otherwise
 ```
@@ -40,7 +41,34 @@ const palindrome = (s, i, j) => {
 };
 
 ```
+* Example: LC5: startcondition:   let maxLength = 1; It is not obvious an error will arise until you consider a single character string
+```
+function longestPalindrome(s) {
+  let startIndex = 0;
+  let maxLength = 1;
+  // Input any part of a string, identify longest palindrome
+  getLongestPalindrome = (left, right) => {
+    while (left >= 0 && right <= s.length && s[left] === s[right]) {
+      const currentLength = right - left + 1;
 
+      if (currentLength > maxLength) {
+        startIndex = left;
+        maxLength = currentLength;
+      }
+      left -= 1;
+      right += 1;
+    }
+  };
+
+  for (let i = 0; i < s.length; i++) {
+    getLongestPalindrome(i, i + 1);
+    getLongestPalindrome(i - 1, i + 1);
+  }
+
+  return s.slice(startIndex, startIndex + maxLength);
+}
+
+```
 ## Useful Javascript Problem Solution Set One
 * [Strings and Arrays](https://github.com/alanchu9222/datastructures_algorithms/wiki/StringsArrays)
 * [Trees and Graphs](https://github.com/alanchu9222/datastructures_algorithms/wiki/TreesGraphs)
