@@ -1,6 +1,6 @@
 # Welcome to the datastructures_algorithms wiki!
 ### Quick start
-* [Start Here](https://leetcode.com/problemset/all/)
+* Refer to leetcode problems here [leet_problemset](https://leetcode.com/problemset/all/)
 * Git clone repository: leetcode_js
 * Write solution in LEETCODE_JS/testcode
 * Run the code from VSCode usig the Terminal: node my-testcode.js
