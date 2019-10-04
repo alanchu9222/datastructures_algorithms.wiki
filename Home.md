@@ -80,7 +80,7 @@ const palindrome = (s, i, j) => {
 ## Useful Javascript Patterns
 * [Pattern Hash Map](https://github.com/alanchu9222/datastructures_algorithms/wiki/Pattern_HashMap)
 * [Pattern Function within Function](https://github.com/alanchu9222/datastructures_algorithms/wiki/Pattern_Currying)
-*
+* [Object.values(values)](https://github.com/alanchu9222/datastructures_algorithms/wiki/Pattern_ObjectValues)
 *
 *
 *
