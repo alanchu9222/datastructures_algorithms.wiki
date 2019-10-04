@@ -1,7 +1,8 @@
 * [longest-palindromic-substring](https://leetcode.com/problems/longest-palindromic-substring/)
 
 # Strategy
-* Use sliding window to identify a palindrome : cost = O(n)
+* Use sliding window to identify a palindrome : cost = O(n) to iterate the string and O(n) to check for palindrome
+* Total cost = O^2(n)
 ```
 E.g. BANANARAMA
 --------------------------------
