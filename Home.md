@@ -1,4 +1,6 @@
 # Welcome to the datastructures_algorithms wiki!
+### Quick start
+* [Start Here](https://leetcode.com/problemset/all/)
 ## Useful Javascript Problem Solution Set One
 * [Strings and Arrays](https://github.com/alanchu9222/datastructures_algorithms/wiki/StringsArrays)
 * [Trees and Graphs](https://github.com/alanchu9222/datastructures_algorithms/wiki/TreesGraphs)
