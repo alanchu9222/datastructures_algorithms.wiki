@@ -8,6 +8,39 @@
 * To run all test cases: Go to datastructures_algorithms/exercise: jest
 * To run One test case: Go to datastructures_algorithms/exercise: jest LC2_addTwoNumbers
 
+### Frequent Coding Errors
+## Test for Initial condition
+* Example LC2: sub[s[i]]=== "FALSE" is treated the same as (sub[s[i]]===0)
+* Must be explicit if (sub[s[i]] === 0) is to be treated as "TRUE"   
+```
+    if (sub[s[i]] || sub[s[i]] === 0) {
+      subStart = sub[s[i]] + 1;
+    } 
+```
+## Test for Edge Case
+* Example LC5: the helper function returns "" on (i===j) unless explicitly specified otherwise
+```
+const palindrome = (s, i, j) => {
+  const sub = s.slice(i, j + 1);
+  let pal = true;
+  if (i === j) {
+    return sub[0];
+  }
+  for (let k = 0; k < sub.length / 2; k++) {
+    if (sub[k] !== sub[sub.length - 1 - k]) {
+      pal = false;
+    }
+  }
+
+  if (pal) {
+    return sub;
+  } else {
+    return "";
+  }
+};
+
+```
+
 ## Useful Javascript Problem Solution Set One
 * [Strings and Arrays](https://github.com/alanchu9222/datastructures_algorithms/wiki/StringsArrays)
 * [Trees and Graphs](https://github.com/alanchu9222/datastructures_algorithms/wiki/TreesGraphs)
