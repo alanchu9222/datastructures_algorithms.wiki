@@ -2,7 +2,9 @@
 ### Quick start
 * [Start Here](https://leetcode.com/problemset/all/)
 * Git clone repository: leetcode_js
-*  
+* Write solution in LEETCODE_JS/testcode
+* Run the code from VSCode usig the Terminal: node my-testcode.js
+
 ## Useful Javascript Problem Solution Set One
 * [Strings and Arrays](https://github.com/alanchu9222/datastructures_algorithms/wiki/StringsArrays)
 * [Trees and Graphs](https://github.com/alanchu9222/datastructures_algorithms/wiki/TreesGraphs)
