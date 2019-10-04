@@ -4,6 +4,7 @@
 * Git clone repository: datastructures_algorithms
 * Write solution in datastructures_algorithms/testcode
 * Run the code from VSCode using the Terminal: node my-testcode.js
+* Transfer solution to the test case e.g. LC2_addTwoNumbers
 * To run all test cases: Go to datastructures_algorithms/exercise: jest
 * To run One test case: Go to datastructures_algorithms/exercise: jest LC2_addTwoNumbers
 
