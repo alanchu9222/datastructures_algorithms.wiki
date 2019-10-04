@@ -17,6 +17,3 @@ BANAN-ANA-RAMA - longest = ANA
 * When the substring is not a palindrome, increment the subStart
 * Check substring by comparing substart with i, substart+1 and i-1 and stop at j where j = (substart+i)/2
 
-
-* [longest-palindromic-substring](https://leetcode.com/problems/longest-palindromic-substring/)
-
