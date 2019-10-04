@@ -1,0 +1,14 @@
+* [longest-palindromic-substring](https://leetcode.com/problems/longest-palindromic-substring/)
+
+# Strategy
+* Use sliding window to identify a palindrome : cost = O(n)
+```
+E.g. BANANARAMA
+--------------------------------
+BAN-ANANARAMA - reset
+B-ANA-NANARAMA - longest = ANA
+BA-NAN-ANARAMA - longest = ANA
+BAN-ANA-NARAMA - longest = ANA
+BANA-NAN-ARAMA - longest = ANA
+BANAN-ANA-RAMA - longest = ANA
+```
