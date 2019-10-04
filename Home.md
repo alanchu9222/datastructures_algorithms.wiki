@@ -47,7 +47,7 @@ const palindrome = (s, i, j) => {
 * [DP and Recursion](https://github.com/alanchu9222/datastructures_algorithms/wiki/DP_Recursion)
 
 ## Useful Javascript Patterns
-* [Hash Map](https://github.com/alanchu9222/datastructures_algorithms/wiki/HashMap)
+* [Hash Map](https://github.com/alanchu9222/datastructures_algorithms/wiki/Pattern_HashMap)
 *
 *
 *
