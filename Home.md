@@ -24,7 +24,7 @@
 # Training Projects Directory
 ### https://github.com/alanchu9222/react-bootcamp.git
 * grid-07-form-inputs: Unsplash API, Semantic UI, CSS feature: grid-row-end
-*
+* 13_MERN_SHOPPING_LIST: Redux, Heroku concurrent deployment: Express-JS and React
 *
 *
 *
