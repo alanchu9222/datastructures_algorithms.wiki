@@ -1,9 +1,11 @@
 # Welcome to the datastructures_algorithms wiki!
 ### Quick start
 * Refer to leetcode problems here [leet_problemset](https://leetcode.com/problemset/all/)
-* Git clone repository: leetcode_js
-* Write solution in LEETCODE_JS/testcode
-* Run the code from VSCode usig the Terminal: node my-testcode.js
+* Git clone repository: datastructures_algorithms
+* Write solution in datastructures_algorithms/testcode
+* Run the code from VSCode using the Terminal: node my-testcode.js
+* To run all test cases: Go to datastructures_algorithms/exercise: jest
+* To run One test case: Go to datastructures_algorithms/exercise: jest LC2_addTwoNumbers
 
 ## Useful Javascript Problem Solution Set One
 * [Strings and Arrays](https://github.com/alanchu9222/datastructures_algorithms/wiki/StringsArrays)
