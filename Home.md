@@ -50,6 +50,10 @@ function longestPalindrome(s) {
 ```
 
 ## Test for Edge Case
+* LC322
+```
+  return minCoinsArray[amt] === Infinity ? -1 : minCoinsArray[amt];
+```
 * E.g LC300 - check for the chase when the input array is blank
 ```
   if (input.length === 0) {
