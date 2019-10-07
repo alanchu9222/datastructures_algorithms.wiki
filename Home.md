@@ -12,6 +12,11 @@
 * To run One test case: Go to datastructures_algorithms/exercise: jest LC2_addTwoNumbers
 
 ### Frequent Coding Errors
+## Read Question Carefully
+```
+Given an array of integers, return indices of the two numbers such that they add up to a specific target.
+```
+* Note: return the indices, not the numbers
 ## Test for Initial condition
 * Example LC2: sub[s[i]]=== "FALSE" is treated the same as (sub[s[i]]===0)
 * Must be explicit if (sub[s[i]] === 0) is to be treated as "TRUE"   
