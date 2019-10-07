@@ -1,4 +1,7 @@
 # Welcome to the datastructures_algorithms wiki!
+### Hard to visualize
+* LC55 canJump
+
 ### Quick start
 * Refer to leetcode problems here [leet_problemset](https://leetcode.com/problemset/all/)
 * Git clone repository: datastructures_algorithms
