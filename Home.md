@@ -50,6 +50,14 @@ function longestPalindrome(s) {
 ```
 
 ## Test for Edge Case
+* E.g LC300 - check for the chase when the input array is blank
+```
+  if (input.length === 0) {
+    return 0;
+  }
+
+```
+
 * Example LC5: the helper function returns "" on (i===j) unless explicitly specified otherwise
 ```
 const palindrome = (s, i, j) => {
