@@ -4,7 +4,8 @@
 ```
 Math.floor(floatNumber);
 ```
-
+# Take home Tasks
+[Read this to prepare for take home tasks](https://www.freecodecamp.org/news/the-essential-guide-to-take-home-coding-challenges-a0e746220dd7/)
 # MUST PRACTISE MORE : to refresh memory
 * LC198 - house robber problem
 * LC53 - maximum subarray
