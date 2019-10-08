@@ -44,7 +44,8 @@
 
 * Check the value first then load the hash map (consider the sequence)
 ```
-Check that the hashmap contains the result
+1. Check that the hashmap contains the result
+2. Then load the value into the hash map
 ```
 ## Read Question Carefully!
 ```
