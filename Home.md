@@ -1,6 +1,6 @@
 # Welcome to the datastructures_algorithms wiki!
 
-# EASY TO FORGET : to refresh soon
+# MUST PRACTISE MORE : to refresh memory
 * LC198 - house robber problem
 * LC53 - maximum subarray
 
