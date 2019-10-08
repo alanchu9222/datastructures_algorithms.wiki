@@ -6,6 +6,10 @@
 * The space complexity is O(n) - where an array/object stores one set of the inputs
 * The method often employs the use of a hash map and a pair of pointers (i and J)
 * The value of the hash map. It allows operations to be done with time complexity O(1)
+### Strategy Names
+* Ratcheting = to shift two pointers, one increment, the other decrement
+* Determine the criteria for ratcheting based on the problem.
+* Example in the water container problem, wince we want the largest possible container, we will choose to keep the larger number every time we ratchet
 
 ### Hard to visualize
 * LC55 canJump
