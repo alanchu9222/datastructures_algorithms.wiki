@@ -1,5 +1,8 @@
 # Welcome to the datastructures_algorithms wiki!
 
+# EASY TO FORGET : to refresh soon
+* LC198 - house robber problem
+
 # The goal especially with arrays and strings
 * WE WANT TO ACHIEVE LINEAR TIME COMPLEXITY
 * The time complexity is O(n) - where the program runs through the input set one time
