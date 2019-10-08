@@ -12,7 +12,41 @@
 * To run One test case: Go to datastructures_algorithms/exercise: jest LC2_addTwoNumbers
 
 ### Frequent Coding Errors
-## Read Question Carefully
+### LeetCode 1 - Array Type Problem
+* Testing for a Key Value Pair in a hashmap: consider for value===0
+* The following out misses the case when visited[j] = 0 i.e. the key value pair has a vaue of zero
+```
+    if (visited[j]) {
+      console.log(
+        " Seeking for target " + target + " Found!" + i + ":" + visited[j]
+      );
+      return [i, visited[j]];
+    } 
+```
+* Explicitly state the condition for value=0 to avoid this problem
+```
+    if (visited[j] || visited[j] === 0) {
+      console.log(
+        " Seeking for target " + target + " Found!" + i + ":" + visited[j]
+      );
+      return [i, visited[j]];
+    }
+```
+* **OR use the keyword "undefined"**
+```
+    if (visited[j] !== undefined) {
+      console.log(
+        " Seeking for target " + target + " Found!" + i + ":" + visited[j]
+      );
+      return [i, visited[j]];
+    }
+```
+
+* Check the value first then load the hash map (consider the sequence)
+```
+Check that the hashmap contains the result
+```
+## Read Question Carefully!
 ```
 Given an array of integers, return indices of the two numbers such that they add up to a specific target.
 ```
