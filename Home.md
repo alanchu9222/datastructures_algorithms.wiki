@@ -59,6 +59,23 @@
 1. Check that the hashmap contains the result
 2. Then load the value into the hash map
 ```
+
+### Comparing arrays - LC15
+* In javascript not possible to compare **ARRAYS** directly - Use JSON.stringify to accomplish this.
+```
+        if (JSON.stringify(thisResult) !== JSON.stringify(lastResult)) {
+          resultSet.push(thisResult);
+          lastResult = thisResult;
+        }
+```
+* Note: Not possible to compare directly
+```
+        if (thisResult !== lastResult) {
+          resultSet.push(thisResult);
+          lastResult = thisResult;
+        }
+
+```
 ## Read Question Carefully!
 ```
 Given an array of integers, return indices of the two numbers such that they add up to a specific target.
