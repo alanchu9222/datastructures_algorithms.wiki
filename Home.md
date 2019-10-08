@@ -4,6 +4,7 @@
 * The time complexity is O(n) - where the program runs through the input set one time
 * The space complexity is O(n) - where an array/object stores one set of the inputs
 * The method often employs the use of a hash map and a pair of pointers (i and J)
+* The value of the hash map. It allows operations to be done with time complexity O(1)
 
 ### Hard to visualize
 * LC55 canJump
