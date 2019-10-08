@@ -1,5 +1,5 @@
 # Welcome to the datastructures_algorithms wiki!
-
+* [Strategy](https://github.com/alanchu9222/datastructures_algorithms/wiki/strategy)
 # MUST PRACTISE MORE : to refresh memory
 * LC198 - house robber problem
 * LC53 - maximum subarray
