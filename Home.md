@@ -1,6 +1,7 @@
 # Welcome to the datastructures_algorithms wiki!
 
 # The goal especially with arrays and strings
+* WE WANT TO ACHIEVE LINEAR TIME COMPLEXITY
 * The time complexity is O(n) - where the program runs through the input set one time
 * The space complexity is O(n) - where an array/object stores one set of the inputs
 * The method often employs the use of a hash map and a pair of pointers (i and J)
