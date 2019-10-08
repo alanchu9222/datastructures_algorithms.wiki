@@ -2,7 +2,7 @@
 
 # EASY TO FORGET : to refresh soon
 * LC198 - house robber problem
-* LC53 - maximum substring
+* LC53 - maximum subarray
 
 # The goal especially with arrays and strings
 * WE WANT TO ACHIEVE LINEAR TIME COMPLEXITY
