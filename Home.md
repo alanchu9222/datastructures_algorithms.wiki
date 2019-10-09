@@ -1,31 +1,14 @@
 # Welcome to the datastructures_algorithms wiki!
-# Recursion
-* LC102 - always remember to check the following
-1. Exit condition
-2. Left Node Recursion
-3. Right Node Recursion
-```
-function levelOrder(root) {
-  let result = [];
 
-  getResult = (node, depth) => {
-    if (!node) {
-      return;
-    }
-    if (!result[depth]) {
-      result[depth] = [];
-    }
-    result[depth].push(node.val);
-    getResult(node.left, depth + 1);
-    getResult(node.right, depth + 1);
-  };
+(1) [Strings and Arrays](https://github.com/alanchu9222/datastructures_algorithms/wiki/StringsArrays)
 
-  getResult(root, 0);
-  return result;
-}
-module.exports = levelOrder;
+(2) [DP and Recursion](https://github.com/alanchu9222/datastructures_algorithms/wiki/DP_Recursion)
+(3) [Trees and Graphs](https://github.com/alanchu9222/datastructures_algorithms/wiki/TreesGraphs)
+(4) [Linked List](https://github.com/alanchu9222/datastructures_algorithms/wiki/LinkedLists)
 
-```
+
+
+
 * [Strategy](https://github.com/alanchu9222/datastructures_algorithms/wiki/strategy)
 # To convert a float to an integer
 ```
