@@ -4,37 +4,12 @@
 3. [Trees and Graphs](https://github.com/alanchu9222/datastructures_algorithms/wiki/TreesGraphs)
 4. [Linked List](https://github.com/alanchu9222/datastructures_algorithms/wiki/LinkedLists)
 
-## Javascript 
+## Javascript and Debugging Technique
 * [javascript](https://github.com/alanchu9222/datastructures_algorithms/wiki/javascript)
 
 
 * [Strategy](https://github.com/alanchu9222/datastructures_algorithms/wiki/strategy)
 
-* If stuck then break out of it 
-```
-binarySearch = (arr, target, start, end) => {
-  let oldMid = 0;
-  while (start <= end) {
-    let mid = Math.floor((start + end) / 2);
-    if (oldMid === mid) {
-      break;
-    }
-    console.log("start " + start + " mid " + mid + " end " + end);
-    if (target === arr[mid]) {
-      return mid;
-    } else {
-      if (arr[mid] < target) {
-        start = mid - 1;
-      } else {
-        end = mid + 1;
-      }
-    }
-    oldMid = mid;
-  }
-  return -1;
-};
-
-```
 # Take home Tasks
 [Read this to prepare for take home tasks](https://www.freecodecamp.org/news/the-essential-guide-to-take-home-coding-challenges-a0e746220dd7/)
 # MUST PRACTISE MORE : to refresh memory
