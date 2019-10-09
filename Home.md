@@ -81,16 +81,6 @@ const palindrome = (s, i, j) => {
 ## Optimization Techniques
 * Reuse the original data with start and end pointers (instead of replicating it with an array or map) - for space optimization
 
-## Useful Javascript Patterns
-* [Pattern Hash Map](https://github.com/alanchu9222/datastructures_algorithms/wiki/Pattern_HashMap)
-* [Pattern Function within Function](https://github.com/alanchu9222/datastructures_algorithms/wiki/Pattern_Currying)
-* [Object.values(values)](https://github.com/alanchu9222/datastructures_algorithms/wiki/Pattern_ObjectValues)
-* Sanitizing a string
-```
-  const sanitized = s.toLowerCase().replace(/[^(\w_)]/g, "");
-```
-*
-*
 ## Javascript Problem Types
 * Strings (Section 2) and Arrays (Section 8)
 * Trees and Graphs (Section 7)
