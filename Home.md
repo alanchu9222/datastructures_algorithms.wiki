@@ -4,9 +4,9 @@
 3. [Trees and Graphs](https://github.com/alanchu9222/datastructures_algorithms/wiki/TreesGraphs)
 4. [Linked List](https://github.com/alanchu9222/datastructures_algorithms/wiki/LinkedLists)
 
-## Javascript and Debugging Technique
+## Javascript and General Technique
 * [javascript](https://github.com/alanchu9222/datastructures_algorithms/wiki/javascript)
-
+* [edgecases](https://github.com/alanchu9222/datastructures_algorithms/wiki/edgecases)
 
 * [Strategy](https://github.com/alanchu9222/datastructures_algorithms/wiki/strategy)
 
