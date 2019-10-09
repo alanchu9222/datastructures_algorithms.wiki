@@ -11,7 +11,8 @@
 * [Strategy](https://github.com/alanchu9222/datastructures_algorithms/wiki/strategy)
 
 # Take home Tasks
-[Read this to prepare for take home tasks](https://www.freecodecamp.org/news/the-essential-guide-to-take-home-coding-challenges-a0e746220dd7/)
+* [takehometasks](https://github.com/alanchu9222/datastructures_algorithms/wiki/takehometasks)
+
 * Note the fix is padding the mid point (+1) and (-1)
 ```
 binarySearch = (arr, target, start, end) => {
