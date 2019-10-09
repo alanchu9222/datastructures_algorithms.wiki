@@ -12,15 +12,6 @@
 
 # Take home Tasks
 [Read this to prepare for take home tasks](https://www.freecodecamp.org/news/the-essential-guide-to-take-home-coding-challenges-a0e746220dd7/)
-# MUST PRACTISE MORE : to refresh memory
-* LC198 - house robber problem
-* LC53 - maximum subarray
-
-# Perform Checks to verify a helper function 
-* Note debug code.. console.log
-```
-    console.log("start " + start + " mid " + mid + " end " + end);
-```
 * Note the fix is padding the mid point (+1) and (-1)
 ```
 binarySearch = (arr, target, start, end) => {
