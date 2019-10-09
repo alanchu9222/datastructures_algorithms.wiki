@@ -1,10 +1,9 @@
 # Welcome to the datastructures_algorithms wiki!
 
-(1) [Strings and Arrays](https://github.com/alanchu9222/datastructures_algorithms/wiki/StringsArrays)
-
-(2) [DP and Recursion](https://github.com/alanchu9222/datastructures_algorithms/wiki/DP_Recursion)
-(3) [Trees and Graphs](https://github.com/alanchu9222/datastructures_algorithms/wiki/TreesGraphs)
-(4) [Linked List](https://github.com/alanchu9222/datastructures_algorithms/wiki/LinkedLists)
+1. [Strings and Arrays](https://github.com/alanchu9222/datastructures_algorithms/wiki/StringsArrays)
+2. [DP and Recursion](https://github.com/alanchu9222/datastructures_algorithms/wiki/DP_Recursion)
+3. [Trees and Graphs](https://github.com/alanchu9222/datastructures_algorithms/wiki/TreesGraphs)
+4. [Linked List](https://github.com/alanchu9222/datastructures_algorithms/wiki/LinkedLists)
 
 
 
