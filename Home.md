@@ -12,6 +12,9 @@ Math.floor(floatNumber);
 
 # Perform Checks to verify a helper function 
 * Note debug code.. console.log
+```
+    console.log("start " + start + " mid " + mid + " end " + end);
+```
 * Note the fix is padding the mid point (+1) and (-1)
 ```
 binarySearch = (arr, target, start, end) => {
