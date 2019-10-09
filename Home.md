@@ -1,3 +1,13 @@
+# Focus on the Goal
+* My goal is Full Stack Engineer
+* I am expected to be able to use a queue, stack, linked list, arrays, etc
+* I am not required to build the data structure for 
+- binary tree
+- linked list
+- arrays
+- etc
+* I am expert in using these data structures
+
 # Practice Problems
 1. [Strings and Arrays](https://github.com/alanchu9222/datastructures_algorithms/wiki/StringsArrays)
 2. [DP and Recursion](https://github.com/alanchu9222/datastructures_algorithms/wiki/DP_Recursion)
