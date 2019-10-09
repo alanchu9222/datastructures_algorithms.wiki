@@ -20,11 +20,11 @@ Don't dive right in. Ask questions first.
 5. Look Back/Refactor
 
 # Blueprints
-1.
-2.
-3.
-4.
-5.
-6.
-7.
+1. Frequency Counter Pattern
+2. 
+3. 
+4. 
+5. 
+6. 
+7. 
 
