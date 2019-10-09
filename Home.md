@@ -1,18 +1,14 @@
-# Welcome to the datastructures_algorithms wiki!
-
+# Practice Problems
 1. [Strings and Arrays](https://github.com/alanchu9222/datastructures_algorithms/wiki/StringsArrays)
 2. [DP and Recursion](https://github.com/alanchu9222/datastructures_algorithms/wiki/DP_Recursion)
 3. [Trees and Graphs](https://github.com/alanchu9222/datastructures_algorithms/wiki/TreesGraphs)
 4. [Linked List](https://github.com/alanchu9222/datastructures_algorithms/wiki/LinkedLists)
 
-
+## Javascript 
+* [javascript](https://github.com/alanchu9222/datastructures_algorithms/wiki/javascript)
 
 
 * [Strategy](https://github.com/alanchu9222/datastructures_algorithms/wiki/strategy)
-# To convert a float to an integer
-```
-Math.floor(floatNumber);
-```
 
 * If stuck then break out of it 
 ```
