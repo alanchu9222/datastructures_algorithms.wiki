@@ -88,38 +88,38 @@ Array (linked list)
 ```
 14. How to merge two sorted linked list? (solution)
 ```
-See (7)
+Skipped: recursion and linked list - out of scope
 ```
-14. How to convert a sorted list to a binary search tree? (solution)
+15. How to convert a sorted list to a binary search tree? (solution)
 ```
-See (7)
+Skipped: recursion and binary tree - out of scope
 ```
-15. Given a linked list and a value x, partition it such that all nodes less than x come before nodes greater than or equal to x. (solution)
+16. Given a linked list and a value x, partition it such that all nodes less than x come before nodes greater than or e8ual to x. (solution)
 ```
 1. Create two heads: headLeft and headRight
 2. Traverse the list: if less than x then link to headLeft, else link to headRIght
 3. Link the tail of headLeft to the headRight
 ```
-16. How to remove duplicates from a sorted linked list? (solution)
+17. How to remove duplicates from a sorted linked list? (solution)
 ```
 1. Traverse the list.
 2. If the next node is the same as the current node, then remove that node (next for current = next for the next node)
 ```
-17 How to find the node at which the intersection of two singly linked lists begins. (solution)
+18 How to find the node at which the intersection of two singly linked lists begins. (solution)
 ```
 * Assumptions: per leetcode: both lists are sorted
 1. Brute force: For each node in list A, traverse list B until found. O(m x n). Space complexity = O(1)
 2. Hash Table: Traverse list A: set up hash table, Traverse list B until found. O(m x n). Space complexity = O(m or n)
 3. Two Pointers: Set up two pointers. Pointer1 traverse list A then list B. Pointer2 traverse list B then list A. The pointers will both land on the same node. That will be the intersection. Time O(m + n) Space O(1)
 ```
-18 How to check if a given linked list is a palindrome? (solution)
+19 How to check if a given linked list is a palindrome? (solution)
 ```
 1. Traverse the list
 2. Push every entry into an array
 3. When the next is the same as the last added to the array, pop the array
 4. If a mismatch is found after the first match, the list is not a palindrome
 ```
-19. How to remove all elements from a linked list of integers which matches with given value? (solution)
+20. How to remove all elements from a linked list of integers which matches with given value? (solution)
 ```
 1. Traverse the list, if the value is found  remove the item
 ```
