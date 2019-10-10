@@ -19,6 +19,8 @@ Sub-problem: if i===true and possible to get to j then set to true
 Time: O(n^2) 
 Space: O(n)
 ```
+* Note: Insert debug statements inside the loops to show all variables
+* Segment the results with a "-------------------------------" for each nested loop
 ### LC62
 ```
 ```
