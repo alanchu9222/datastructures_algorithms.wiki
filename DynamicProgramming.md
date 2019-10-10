@@ -3,6 +3,7 @@
 1. There is always a subproblem - that can be used to solve the main problem
 
 ### LC55 - Jump Game
+* What is the problem scaling with? number of elements in the array.
 * Determine if it is possible to jump from left to right (any number of steps)
 * [2,3,1,1,4] - TRUE - 3 steps from  index 0
 * [3,2,1,0,4] - FALSE - not possible from  index 0
@@ -22,6 +23,7 @@ Space: O(n)
 * Note: Insert debug statements inside the loops to show all variables
 * Segment the results with a "-------------------------------" for each nested loop
 ### LC62 - Unique Paths
+* What is the problem scaling with? size of the grid.
 * Find the number of unique paths for the robot to get to the end of the m x n grid
 * Sub-problem: Analyse case 3x3 - use a dpArray to represent number of ways to 
 * get to a cell on the grid
@@ -48,6 +50,7 @@ Space: O(mxn)
 
 ```
 ### LC70
+* What is the problem scaling with? number of steps.
 1. It seems like DP problem when it appears that the problem is scalable
 2. I.e. What happens with three steps can be used to deduce what happens with 100 steps.
 3. That should trigger an analysis of the first five steps
@@ -57,6 +60,7 @@ Space: O(mxn)
 ```
 ```
 ### LC198 - Maximum Loot
+* What is the problem scaling with? number of houses.
 * What is the maximum loot for a given street if it is not possible to rob two adjacent houses
 * Analysis
 ```
@@ -72,6 +76,7 @@ A one dimensional dp-array is set up, each element records the maximum loot poss
 max-loot = Maximum value (h[n]+h[n-2], h[n-1])
 ```
 ### LC300 - Length of the longest increasing subsequence
+* What is the problem scaling with? numbers in the list.
 * [10,9,2,5,3,7,101,18]
 * [Analysis Video](https://www.youtube.com/watch?v=fV-TF4OvZpk&yt=281)
 * Analysis
@@ -94,15 +99,20 @@ Space = O(n)
 ```
 
 ### LC322 - Coin Change
+* What is the problem scaling with? total amount (pay extra attention especially when theres two inputs)
 * Calculate the smallest number of coins for a given amount
 * Example: [1, 2, 5] amount = 11
 * Question: What is the problem scaling with? Target Amount or number of coins?
 * Analysis
 ```
-Create a dp-array for minimum coins.  
-[1, 2, 5]     [0,0,0]
-[1, 2, 5]     [11,0,0]
-[1, 2, 5]     [0,0,0]
-[1, 2, 5]     [0,0,0]
+Create a dp-array for minimum coins.   Scale the problem based on the amount.
+[1, 2, 5]     [ 0, 0, 0, 0, 0, 0, 0, 0 ]  ZERO
+[1, 2, 5]     [ 0, 1, 0, 0, 0, 0, 0, 0 ]   1 <= add one coin to any previous cases
+[1, 2, 5]     [ 0, 1, 1, 0, 0, 0, 0, 0 ]   2 <= add one coin to any previous cases OR use one coin instead       
+[1, 2, 5]     [ 0, 1, 1, 2, 0, 0, 0, 0 ]   3 <= add one coin to any previous cases OR use one coin instead
+[1, 2, 5]     [ 0, 1, 1, 2, 0, 0, 0, 0 ]   4 <= add one coin to any previous cases OR use one coin instead
 ```
+* Note: consider range of amounts before not just the last one, since the coins have different sizes
+* I.e. if only using one dollar coin then only consider one previous
+* I.e. Since there is 2 dollar coin have to consider two previous and so on.
 
