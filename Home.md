@@ -16,7 +16,7 @@
 
 [All Solutions](https://github.com/dear-lizhihua/LeetCode-JavaScript-2)
 5. Problems Outside of Scope
-* LC148 - Sort a linked list: Two concepts in one not realistic for interview: Recursion and Linked list
+* LC148 - Sort a linked list: Merge Sort and Linked list (two concepts in one)
 ## Javascript and General Technique
 * [javascript](https://github.com/alanchu9222/datastructures_algorithms/wiki/javascript)
 * [edgecases](https://github.com/alanchu9222/datastructures_algorithms/wiki/edgecases)
