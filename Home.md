@@ -15,7 +15,7 @@
 4. [Linked List](https://github.com/alanchu9222/datastructures_algorithms/wiki/LinkedLists)
 
 * [All Solutions](https://github.com/dear-lizhihua/LeetCode-JavaScript-2)
-* [Kevin N](https://www.youtube.com/channel/UCKvwPt6BifPP54yzH99ff1g)
+* [Kevin N - solve it in 30 mins](https://www.youtube.com/watch?v=iGFnsuMeUQY&t=89s)
 5. Problems Outside of Scope
 * LC148 - Sort a linked list: Merge Sort and Linked list (two concepts in one)
 ## Javascript and General Technique
