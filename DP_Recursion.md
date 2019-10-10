@@ -1,3 +1,9 @@
+# Strategy 
+1. What is the base condition
+2. What is the exit condition
+3. What is the next step. 
+4. If next step is ok. All future steps would be ok. Test the assumption.
+
 # Fibonacci
 ```
 /*
