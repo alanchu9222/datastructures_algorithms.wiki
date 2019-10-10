@@ -6,6 +6,8 @@
 * Determine if it is possible to jump from left to right (any number of steps)
 * [2,3,1,1,4] - TRUE - 3 steps from  index 0
 * [3,2,1,0,4] - FALSE - not possible from  index 0
+* Brute force: Iterate the Array, for each element check if we can reach n=last index: O(n^2)
+* -------------------------------------------------------------------------------------------------
 * Sub problem for DP solution
 * Prove that it works for i=1, by induction extend to i=n
 ```
