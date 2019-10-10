@@ -37,6 +37,16 @@ Space: O(n)
 Time: O(mxn) 
 Space: O(mxn)
 ```
+* Note: creation of 2D array is shaky - need to remember - its an array within an array
+```
+  let dpArray = new Array(m);
+  /// Set up initial values for col 1
+  for (let i = 0; i < m; i++) {
+    dpArray[i] = new Array(n);
+    dpArray[i][0] = 1;
+  }
+
+```
 ### LC70
 ```
 ```
