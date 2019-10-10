@@ -126,5 +126,13 @@ Skipped: recursion and binary tree - out of scope
 Leetcode:
 * LC19:
 * LC21:
+```
+1. Create a dummyHead
+2. Point to the head of list A or list B: whichever one is smaller
+3. Advance to the selected node (assume node A)
+4. The next node is the next of the selected node (A) or the other node (B) 
+5. If next of node A is null, then next is node B 
+6. If node B is null, then end 
+```
 * LC141:
 * LC206:
