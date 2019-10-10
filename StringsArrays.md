@@ -16,15 +16,16 @@ Time = O(n) Space = O(n)
 2. Loop to either increment left or decrement right : retain the one that gives the bigger container 
 (record the highest number)
 3. Loop while left<right 
-
 Time = O(n) Space = O(1)
 ```
 * LC15: Three Sum 
 * Find in the array three numbers that add up to zero
 ```
-1. Iterate the array
-2. For each value (seek out the pair on the right hand side that adds up to zero): use two pointers left and right
-3. If left 
+1. Sort the Array
+2. Iterate the array left to right
+3. For each value (seek out the pair on the right hand side that adds up to zero): use two pointers left and right
+4. If left.val + right.val < i.val then decrement right else increment left
+5. If left.val + right.val === i.val then push the solution set into the result array 
 ```
 * [LC3 - lengthOfLongestSubstring](https://github.com/alanchu9222/datastructures_algorithms/wiki/LC3)
 
