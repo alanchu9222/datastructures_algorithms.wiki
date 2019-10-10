@@ -75,11 +75,21 @@ max-loot = Maximum value (h[n]+h[n-2], h[n-1])
 * [10,9,2,5,3,7,101,18]
 * [Analysis Video](https://www.youtube.com/watch?v=fV-TF4OvZpk&yt=281)
 * Analysis
-* It seems like a DP problem: a sequence detected in the array can be used to 
 ```
+Create a DP array: each element represents the longest sub-sequence from that position
+[10,9,2,5,3,7,101,18]   [1,1,1,1,1,1,1]   i = 0  The prev value not considered since descending
+[10,9,2,5,3,7,101,18]   [1,1,1,1,1,1,1]   i = 1  The prev value not considered since descending
+[10,9,2,5,3,7,101,18]   [1,1,1,1,1,1,1]   i = 2  The prev value not considered since descending
+[10,9,2,5,3,7,101,18]   [1,1,1,2,1,1,1]   i = 3  The value = Max(num[i]+num[i+1], num[i]) since ascending
 ```
 * Solution
 ```
+1. create a dp array size = input array: initialised with all elements value = 1
+2. iterate through the array and update the number if ascending sequence
+3. return the biggest number in the array
+
+Time = O(n^2)
+Space = O(n)
 
 ```
 
