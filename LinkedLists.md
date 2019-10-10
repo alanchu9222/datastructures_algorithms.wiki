@@ -1,3 +1,14 @@
+### Always check the test harness before writing the code
+* Is the data structure : node: {val,next} ???
+```
+function mergeTwoLists(l1, l2) {
+  console.log("---------------------TEST-----------------");
+  while (l2) {
+    console.log(l2.val);
+    l2 = l2.next;
+  }
+}
+``` 
 [Reference for Linked List Problems](https://hackernoon.com/top-20-linked-list-coding-problems-from-programming-job-interviews-756d4a2bf652)
 
 1. How do you find the middle element of a singly linked list in one pass? (solution)tail of the list, the 
