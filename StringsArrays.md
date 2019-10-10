@@ -27,6 +27,12 @@ Time = O(n) Space = O(1)
 4. If left.val + right.val < i.val then decrement right else increment left
 5. If left.val + right.val === i.val then push the solution set into the result array 
 ```
+* LC53 - maximum subarray
+```
+1. Iterate the array left to right
+2. For each iteration, search the subsequent elements in the sequence for the biggest number, and store the maxNum
+3.
+```
 * [LC3 - lengthOfLongestSubstring](https://github.com/alanchu9222/datastructures_algorithms/wiki/LC3)
 
 
