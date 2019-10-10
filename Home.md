@@ -18,6 +18,9 @@
 * [Kevin N - solve it in 30 mins](https://www.youtube.com/watch?v=iGFnsuMeUQY&t=89s)
 5. Problems Outside of Scope
 * LC148 - Sort a linked list: Merge Sort and Linked list (two concepts in one)
+6. Hard Problems - need to practise more
+* [Hard Problems](https://github.com/alanchu9222/datastructures_algorithms/wiki/HardProblems)
+
 ## Javascript and General Technique
 * [javascript](https://github.com/alanchu9222/datastructures_algorithms/wiki/javascript)
 * [edgecases](https://github.com/alanchu9222/datastructures_algorithms/wiki/edgecases)
