@@ -9,6 +9,10 @@ function mergeTwoLists(l1, l2) {
   }
 }
 ``` 
+### Consider starting with dummy head
+```
+  const dummyHead = { next: null};
+```
 [Reference for Linked List Problems](https://hackernoon.com/top-20-linked-list-coding-problems-from-programming-job-interviews-756d4a2bf652)
 
 1. How do you find the middle element of a singly linked list in one pass? (solution)tail of the list, the 
