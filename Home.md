@@ -8,6 +8,12 @@
 - etc
 * I am expert in using these data structures
 
+# Interview Questions
+1. [Front End](https://github.com/alanchu9222/datastructures_algorithms/wiki/FrontEnd)
+2. [Back End](https://github.com/alanchu9222/datastructures_algorithms/wiki/BackEnd)
+3. [General](https://github.com/alanchu9222/datastructures_algorithms/wiki/General)
+
+
 # Practice Problems
 1. [Strings and Arrays](https://github.com/alanchu9222/datastructures_algorithms/wiki/StringsArrays)
 2. [DP and Recursion](https://github.com/alanchu9222/datastructures_algorithms/wiki/DP_Recursion)
