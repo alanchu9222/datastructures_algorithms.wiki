@@ -1,4 +1,7 @@
-# Strategy 
+### Review Dynamic Programming with LeetCode
+* [Dynamic Programming](https://github.com/alanchu9222/datastructures_algorithms/wiki/DynamicProgramming)
+
+# Strategy for Recursion
 1. What is the base condition
 2. What is the exit condition
 3. What is the next step. 
