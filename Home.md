@@ -13,6 +13,7 @@
 2. [Back End](https://github.com/alanchu9222/datastructures_algorithms/wiki/BackEnd)
 3. [Full Stack](https://github.com/alanchu9222/datastructures_algorithms/wiki/FullStack)
 4. [General](https://github.com/alanchu9222/datastructures_algorithms/wiki/General)
+5. [MicroProjects](https://github.com/alanchu9222/datastructures_algorithms/wiki/MicroProjects)
 
 # Practice Problems
 1. [Strings and Arrays](https://github.com/alanchu9222/datastructures_algorithms/wiki/StringsArrays)
