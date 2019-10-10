@@ -100,6 +100,7 @@ Space = O(n)
 
 ### LC322 - Coin Change
 * What is the problem scaling with? total amount (pay extra attention especially when theres two inputs)
+* NOTE: NOT NUMBER OF COINS!!!
 * Calculate the smallest number of coins for a given amount
 * Example: [1, 2, 5] amount = 11
 * Question: What is the problem scaling with? Target Amount or number of coins?
