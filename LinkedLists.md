@@ -86,7 +86,11 @@ Array (linked list)
 13. How to remove Nth Node from the end of a linked list? (solution)
 ```
 ```
-14. How to merge two sorted linked list? (solution)How to convert a sorted list to a binary search tree? (solution)
+14. How to merge two sorted linked list? (solution)
+```
+See (7)
+```
+14. How to convert a sorted list to a binary search tree? (solution)
 ```
 See (7)
 ```
