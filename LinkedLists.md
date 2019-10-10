@@ -46,9 +46,12 @@ Time complexity = O(n)
 ```
 8. How do you find the sum of two linked lists using Stack? (solution)
 * Leetcode #2:  Assumptions: 
+```
 1.There are two numbers 
 2. both stored in reverse order
 3. each digit is a node in the list
+```
+* Solution
 ```
 1. Create a node as head for the new list
 2. Traverse both lists together: sum the values for both nodes if values exist.
