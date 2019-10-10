@@ -149,5 +149,10 @@ Leetcode:
 5. If next of node A is null, then next is node B 
 6. If node B is null, then end 
 ```
-* LC141:
+* LC141: HARD!!!
+```
+1. Two pointers: fast and slow
+2. If fast.val === slow.val: TRUE!
+3. Else false
+```
 * LC206:
