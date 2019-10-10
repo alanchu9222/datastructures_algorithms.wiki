@@ -1,3 +1,31 @@
+### Practise pseudocode (Repeat ShortList)
+* LC15
+
+### Practise pseudocode
+* LC1: Two sum 
+```
+1. Set up a hashmap: key = number: value = index
+2. Iterate through the array
+3. If the complement of the number (target-n) is in the hashmap, return the index
+
+Time = O(n) Space = O(n)
+```
+* LC11: Largest Container
+```
+1. Initialize two pointers left and right: for first and last index of the array
+2. Loop to either increment left or decrement right : retain the one that gives the bigger container 
+(record the highest number)
+3. Loop while left<right 
+
+Time = O(n) Space = O(1)
+```
+* LC15: Three Sum 
+* Find in the array three numbers that add up to zero
+```
+1. Iterate the array
+2. For each value (seek out the pair on the right hand side that adds up to zero): use two pointers left and right
+3. If left 
+```
 * [LC3 - lengthOfLongestSubstring](https://github.com/alanchu9222/datastructures_algorithms/wiki/LC3)
 
 
