@@ -71,9 +71,18 @@ Robbing houses from left to right
 A one dimensional dp-array is set up, each element records the maximum loot possible at that house
 max-loot = Maximum value (h[n]+h[n-2], h[n-1])
 ```
-### LC300
+### LC300 - Length of the longest increasing subsequence
+* [10,9,2,5,3,7,101,18]
+* [Analysis Video](https://www.youtube.com/watch?v=fV-TF4OvZpk&yt=281)
+* Analysis
+* It seems like a DP problem: a sequence detected in the array can be used to 
 ```
 ```
+* Solution
+```
+
+```
+
 ### LC322
 ```
 ```
