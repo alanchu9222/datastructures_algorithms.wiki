@@ -48,6 +48,12 @@ Space: O(mxn)
 
 ```
 ### LC70
+1. It seems like DP problem when it appears that the problem is scalable
+2. I.e. What happens with three steps can be used to deduce what happens with 100 steps.
+3. That should trigger an analysis of the first five steps
+4. The first five steps show that it is a fibonacci sequence
+5. A dynamic array is used to store numbers in the sequence, where the last two numbers are used to work out the next 
+   number in the sequence.
 ```
 ```
 ### LC198
