@@ -1,1 +1,1 @@
-[Full Stack Interview](3. [Full Stack](https://github.com/alanchu9222/datastructures_algorithms/wiki/FullStack))
+[Full Stack Interview](https://www.toptal.com/full-stack/interview-questions)
