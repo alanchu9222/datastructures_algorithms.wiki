@@ -93,7 +93,16 @@ Space = O(n)
 
 ```
 
-### LC322
+### LC322 - Coin Change
+* Calculate the smallest number of coins for a given amount
+* Example: [1, 2, 5] amount = 11
+* Question: What is the problem scaling with? Target Amount or number of coins?
+* Analysis
 ```
+Create a dp-array for minimum coins.  
+[1, 2, 5]     [0,0,0]
+[1, 2, 5]     [11,0,0]
+[1, 2, 5]     [0,0,0]
+[1, 2, 5]     [0,0,0]
 ```
 
