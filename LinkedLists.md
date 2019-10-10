@@ -140,7 +140,7 @@ Skipped: recursion and binary tree - out of scope
 ```
 Leetcode:
 * LC19:
-* LC21:
+* LC21: VERY HARD!!!
 ```
 1. Create a dummyHead
 2. Point to the head of list A or list B: whichever one is smaller
