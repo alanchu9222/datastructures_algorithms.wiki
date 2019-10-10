@@ -14,6 +14,8 @@
 3. [Trees and Graphs](https://github.com/alanchu9222/datastructures_algorithms/wiki/TreesGraphs)
 4. [Linked List](https://github.com/alanchu9222/datastructures_algorithms/wiki/LinkedLists)
 
+[All Solutions](https://github.com/dear-lizhihua/LeetCode-JavaScript-2)
+
 ## Javascript and General Technique
 * [javascript](https://github.com/alanchu9222/datastructures_algorithms/wiki/javascript)
 * [edgecases](https://github.com/alanchu9222/datastructures_algorithms/wiki/edgecases)
