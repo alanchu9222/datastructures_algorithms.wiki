@@ -56,8 +56,20 @@ Space: O(mxn)
    number in the sequence.
 ```
 ```
-### LC198
+### LC198 - Maximum Loot
+* What is the maximum loot for a given street if it is not possible to rob two adjacent houses
+* Analysis
 ```
+Robbing houses from left to right
+[1,2,3,1]  - 1
+[1,2,3,1]  - Max(1,2)
+[1,2,3,1]  - Max(1+3,2)
+[1,2,3,1]  - Max(1+?,2) ? is the maximum loot from step 3 above
+```
+* Solution
+```
+A one dimensional dp-array is set up, each element records the maximum loot possible at that house
+max-loot = Maximum value (h[n]+h[n-2], h[n-1])
 ```
 ### LC300
 ```
