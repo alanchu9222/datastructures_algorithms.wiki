@@ -21,8 +21,21 @@ Space: O(n)
 ```
 * Note: Insert debug statements inside the loops to show all variables
 * Segment the results with a "-------------------------------" for each nested loop
-### LC62
+### LC62 - Unique Paths
+* Find the number of unique paths for the robot to get to the end of the m x n grid
+* Sub-problem: Analyse case 3x3 - use a dpArray to represent number of ways to 
+* get to a cell on the grid
 ```
+0 1 1 1  1
+1 2 3 4  5
+1 3 6 10 15
+``` 
+```
+1. Create dpArray of size m x n: filled with 0
+2. Iterate through the array and return the number of paths at position dpArray(m,n)
+
+Time: O(mxn) 
+Space: O(mxn)
 ```
 ### LC70
 ```
