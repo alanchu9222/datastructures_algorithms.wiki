@@ -20,7 +20,8 @@ for (var i = 0; i < 10; ++i) {
   element.onclick = function() {
     alert("hello from element " + i);
   };
-}```
+}
+```
 * Correct implementation: make a copy of i
 ```
 for (var i = 0; i < 10; ++i) {
