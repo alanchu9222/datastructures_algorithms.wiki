@@ -21,6 +21,9 @@ Function expressions: Regardless of Var or Const, cannot be used.
 1. Event delegation is a technique for listening to events where you delegate a parent element as the listener for all of the events that happen inside it.
 2. The event starts at the element that triggered it (saying, changing the #email field in an example). Then, it bubbles up to each of it’s parent elements until it reaches the html element.
 3. Event capture: Most events bubble. But some, like the focus event, do not.
+* Question 18: Suppose we create two new objects using a function constructor. How can we allow both objects to have access to a new method that we want create?
+* Question 24: Function A declares variable X and returns function B. Can function B access variable X?
+- Yes because of closures
 ### What is a closure
 * Closure: A retained scope. I.e. the concept that when you declare a function within another function, the outer function's scope is accessible within the inner function.
 * Common error with closure: 10 event handler all point to same value of i
