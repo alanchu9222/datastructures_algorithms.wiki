@@ -51,6 +51,17 @@ Question 30: In the module pattern, why can public methods access private functi
 ```
 Because a closure was created
 ```
+
+### Jonas - topics to review
+```
+Can we call the function expressions A at line 126 in our code if A is declared in line 253?
+Thanks to hoisting:
+In JavaScript, scopes are created by:
+Which of the following statements about the 'this' keyword is NOT correct?
+Suppose we create two new objects using a function constructor. How can we allow both objects to have access to a new method that we want create?
+Function A declares variable X and returns function B. Can function B access variable X?
+In the module pattern, why can public methods access private functions and variables?
+```
 ### What is a closure
 * Closure: A retained scope. I.e. the concept that when you declare a function within another function, the outer function's scope is accessible within the inner function.
 * Common error with closure: 10 event handler all point to same value of i
