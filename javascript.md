@@ -10,6 +10,7 @@
 ```
 * [Function expression vs declaration](https://medium.com/@mandeep1012/function-declarations-vs-function-expressions-b43646042052)
 * Question 10: Hoisting: vars and functions are hoisted. Let and Const are not hoisted.
+* Vars are set to undefined at creation phase - thanks to hoisting
 ```
 A var can be assigned a value before they are declared.
 Const and Let cannot be assigned a value before they are declared.
