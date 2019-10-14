@@ -9,6 +9,12 @@
 5. Function declaration NOT hoisted to the top of the code
 ```
 * [Function expression vs declaration](https://medium.com/@mandeep1012/function-declarations-vs-function-expressions-b43646042052)
+* Question 10: Hoisting: vars and functions are hoisted. Let and Const are not hoisted.
+```
+A var can be assigned a value before they are declared.
+Const and Let cannot be assigned a value before they are declared.
+Function expressions: Regardless of Var or Const, cannot be used.
+``` 
 
 ### What is a closure
 * Closure: A retained scope. I.e. the concept that when you declare a function within another function, the outer function's scope is accessible within the inner function.
