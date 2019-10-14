@@ -15,7 +15,12 @@ A var can be assigned a value before they are declared.
 Const and Let cannot be assigned a value before they are declared.
 Function expressions: Regardless of Var or Const, cannot be used.
 ``` 
-
+* Question 16: What is NOT true about event delegation?
+* What's the difference between JavaScript event delegation, bubbling, and capturing?
+* [Whats the diff?](https://gomakethings.com/whats-the-difference-between-javascript-event-delegation-bubbling-and-capturing/)
+1. Event delegation is a technique for listening to events where you delegate a parent element as the listener for all of the events that happen inside it.
+2. The event starts at the element that triggered it (saying, changing the #email field in an example). Then, it bubbles up to each of it’s parent elements until it reaches the html element.
+3. Event capture: Most events bubble. But some, like the focus event, do not.
 ### What is a closure
 * Closure: A retained scope. I.e. the concept that when you declare a function within another function, the outer function's scope is accessible within the inner function.
 * Common error with closure: 10 event handler all point to same value of i
