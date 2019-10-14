@@ -64,6 +64,19 @@ Function A declares variable X and returns function B. Can function B access var
 In the module pattern, why can public methods access private functions and variables?
 ```
 ### What is a closure
+```
+function makeFunc() {
+  var name = 'Mozilla';
+  function displayName() {
+    alert(name);
+  }
+  return displayName;
+}
+
+var myFunc = makeFunc();
+myFunc();
+```
+
 * Closure: A retained scope. I.e. the concept that when you declare a function within another function, the outer function's scope is accessible within the inner function.
 * Common error with closure: 10 event handler all point to same value of i
 ```
