@@ -1,3 +1,18 @@
+### Reduce method
+```
+    <script> 
+        var arr = [10, 20, 30, 40, 50, 60]; 
+   
+        function sumofArray(sum, num) { 
+            return sum + num; 
+        } 
+        function myGeeks(item) { 
+            document.getElementById("GFG").innerHTML 
+                    = arr.reduce(sumofArray); 
+        } 
+    </script> 
+```
+
 ### 30 Questions - Jonas
 
 * Question 9: Function declaration and function expression what is the difference 
