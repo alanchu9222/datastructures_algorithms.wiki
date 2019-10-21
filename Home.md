@@ -31,7 +31,7 @@
 ## Javascript and General Technique
 * [javascript](https://github.com/alanchu9222/datastructures_algorithms/wiki/javascript)
 * [edgecases](https://github.com/alanchu9222/datastructures_algorithms/wiki/edgecases)
-
+* [javascript2](https://github.com/alanchu9222/datastructures_algorithms/wiki/javascript2)
 * [Strategy](https://github.com/alanchu9222/datastructures_algorithms/wiki/strategy)
 
 # Take home Tasks
