@@ -14,3 +14,4 @@ npm start
 * Solution: use a div called nav-button instead of an anchor tag  
 ### Lessons learned
 1. To find out which repo: git remote -v
+2. To deploy : git push heroku master
