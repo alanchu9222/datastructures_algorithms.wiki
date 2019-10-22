@@ -14,6 +14,16 @@ npm start
 * Solution: use a div called nav-button instead of an anchor tag  
 * Problem: Deploy to heroku. cannot find module '@material-ui/core/styles/MuiThemeProvider'
 * Solution: npm install @material-ui/core@next 
+* [UI import error solution](https://stackoverflow.com/questions/42397361/reactjs-and-material-ui-library-import-error)
+* Problem: unable to right align the img 
+* Solution
+```
+img {
+  display: block;
+  margin-left: auto;
+}
+
+```
 ### Lessons learned
 1. To find out which repo: git remote -v
 2. To deploy : git push heroku master
