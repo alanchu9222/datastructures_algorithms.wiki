@@ -21,7 +21,7 @@ network engineers or IT support specialists employed by an expanding MSP.
 * 58% of firms hire because of expansion
 * 50% of firms hire because they need new technology
 
-* Top five problems with industry
+### Top five problems with industry
 1. Lack of skills in new areas
 2. Lack of soft skills
 3. Intense competition for talent
