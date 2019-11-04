@@ -21,6 +21,6 @@ network engineers or IT support specialists employed by an expanding MSP.
 * 58% of firms hire because of expansion
 * 50% of firms hire because they need new technology
 # My offerings
-1. > 10 years professional experience
+1. Over 10 years professional experience
 2. Up to date portfolio - React Redux
-3. Agile Process
+3. Agile Process - Project Management Skills
