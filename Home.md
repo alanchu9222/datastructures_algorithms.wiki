@@ -7,7 +7,11 @@
 - arrays
 - etc
 * I am expert in using these data structures
-# Interview Questions
+# Interview Readiness
+1. [I am enough](https://github.com/alanchu9222/datastructures_algorithms/wiki/IamEnough)
+2. [Checklist](https://github.com/alanchu9222/datastructures_algorithms/wiki/Checklist)
+3. [Benchmark US Style](https://github.com/alanchu9222/datastructures_algorithms/wiki/US-Style)
+4. [Benchmark Aussie Style](https://github.com/alanchu9222/datastructures_algorithms/wiki/Aussie-Style)
 
 # Portfolio Review
 1. [Portfolio](https://github.com/alanchu9222/datastructures_algorithms/wiki/Portfolio)
