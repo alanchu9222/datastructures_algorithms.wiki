@@ -34,6 +34,8 @@ translating into a lower replacement rates. This trend is unlikely to reverse.
 * [The story in Australia](https://www.gartner.com/en/newsroom/press-releases/2018-10-31-gartner-forecasts-it-spending-in-australia-to-grow-3-5-percent-in-2019)
 * Despite lagging the United States by six years for cloud spending (as a percentage of total enterprise IT spending), Australia is typifying the growth and spending patterns of a country shifting quickly to digital business. Application software represents 33 percent of the incremental spending on IT every year from 2019 through 2022. A subset of IT services, including consulting, implementation and managed services, and cloud infrastructure services, represents on average 37 percent of incremental spending. Enterprises are shifting from capital expenditure (capex) and commoditized technology such as fixed and mobile communications services, toward investment in technologies that advance digital business, such as cloud, security and advanced analytics including augmented and artificial intelligence.
 
+* IT services represents the largest category of IT spending in Australia and is also showing healthy growth. The market is forecast to reach $34.4 billion in 2019, an increase of 4.4 percent from 2018. An expected global slowdown in economic prosperity, paired with internal pressures to cut spending, is driving organizations to optimize enterprise external spend for business services such as consulting. In a recent Gartner study, 46 percent of organizations indicated that IT services and supplier consolidation was in their top three most-effective cost-optimization approaches.
+
 ### Top five problems with industry
 1. Lack of skills in new areas
 2. Lack of soft skills
