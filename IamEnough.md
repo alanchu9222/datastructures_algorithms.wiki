@@ -48,4 +48,4 @@ translating into a lower replacement rates. This trend is unlikely to reverse.
 2. Up to date portfolio - React Redux
 3. Agile Process - Project Management Skills
 4. Excellent soft skills
-5. Test Automation with WebDriver, Mocha, Jest
+5. Test Automation with WebDriver, Mocha, Jest, Jenkins
