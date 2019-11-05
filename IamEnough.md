@@ -21,6 +21,10 @@ network engineers or IT support specialists employed by an expanding MSP.
 * 58% of firms hire because of expansion
 * 50% of firms hire because they need new technology
 
+### The story in Australia - Oct 2018
+* [The story in Australia](https://www.gartner.com/en/newsroom/press-releases/2018-10-31-gartner-forecasts-it-spending-in-australia-to-grow-3-5-percent-in-2019)
+* Despite lagging the United States by six years for cloud spending (as a percentage of total enterprise IT spending), Australia is typifying the growth and spending patterns of a country shifting quickly to digital business. Application software represents 33 percent of the incremental spending on IT every year from 2019 through 2022. A subset of IT services, including consulting, implementation and managed services, and cloud infrastructure services, represents on average 37 percent of incremental spending. Enterprises are shifting from capital expenditure (capex) and commoditized technology such as fixed and mobile communications services, toward investment in technologies that advance digital business, such as cloud, security and advanced analytics including augmented and artificial intelligence.
+
 ### Top five problems with industry
 1. Lack of skills in new areas
 2. Lack of soft skills
