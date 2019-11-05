@@ -18,6 +18,14 @@ occur due to a growing customer base in more conventional roles, such as
 network engineers or IT support specialists employed by an expanding MSP.
 ```
 * IT is a 5 trillion global industry - USA is 33%
+```
+Enterprise software spending is forecast to experience the highest growth with a 
+10.4 percent increase in 2019 (see Table 1). Devices spending is forecast to decline 
+slightly in 2018 and 2019. Despite small increases in average selling prices across 
+all devices in Australia, unit volumes are declining. Enterprises are buying fewer PCs, 
+laptops, tablets and mobile phones. Steadily increasing lifespans across all devices is 
+translating into a lower replacement rates. This trend is unlikely to reverse.
+```
 * 50% of firms find it harder in 2019 than 2018 to hire
 * 58% of firms hire because of expansion
 * 50% of firms hire because they need new technology
