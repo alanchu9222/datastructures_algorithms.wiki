@@ -16,9 +16,14 @@ Note: Complicated solutions are memorized - not realistic to work this out on th
 Github repo: https://github.com/StephenGrider/AlgoCasts.git
 Note: jest reversestring/test.js --watch
 
-# 3 String Reversal
+# 3 String Reversal: Lessons
 1. Solution: arr.split('') arr.join('') arr.reverse
-2.
+2. Solution: don't use for(let i= 0; i<str.length; i++) instead use the following:
+```
+for(let i of str){
+...
+}
+``` 
 3.
 
 
