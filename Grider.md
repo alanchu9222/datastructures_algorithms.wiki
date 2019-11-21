@@ -48,3 +48,8 @@ function palindrome(str) {
 }
 ```
 * Every array element must pass the test 
+
+# 6 MaxChars
+* To find the most number of characters in a word 
+* Use Object as a hashtable
+* Use FOR IN loop to iterate to identify the max value
