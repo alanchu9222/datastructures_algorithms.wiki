@@ -36,4 +36,14 @@ Note: Array helper methods - reducer is the hardest one
 https://medium.com/@voonminghann/array-helper-methods-in-es6-412dbc3f845b
 ```
 
+# 4 Palindrome
+* Use of the array helper function Every
+* Remember that there is a "return" in the inner loop
+```
+function palindrome(str) {
+  return str.split("").every((char, i) => {
+    return char === str[str.length - i - 1];
+  });
+}
+```
 
