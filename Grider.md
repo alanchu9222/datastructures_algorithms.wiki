@@ -46,4 +46,4 @@ function palindrome(str) {
   });
 }
 ```
-
+* Every array element must pass the test 
