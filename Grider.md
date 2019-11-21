@@ -31,7 +31,7 @@ function reverse(str) {
   }, "");
 }
 ```
-4. Array helper methods
+Note: Array helper methods - reducer is the hardest one
 ```
 https://medium.com/@voonminghann/array-helper-methods-in-es6-412dbc3f845b
 ```
