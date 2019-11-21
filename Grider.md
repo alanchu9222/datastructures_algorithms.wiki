@@ -53,3 +53,11 @@ function palindrome(str) {
 * To find the most number of characters in a word 
 * Use Object as a hashtable
 * Use FOR IN loop to iterate to identify the max value
+```
+  for (char in hm) {
+    if (hm[char] > maxCount) {
+      maxChar = char;
+      maxCount = hm[char];
+    }
+  }
+```
