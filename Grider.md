@@ -21,9 +21,19 @@ Note: jest reversestring/test.js --watch
 2. Solution: don't use for(let i= 0; i<str.length; i++) instead use the following:
 ```
 for(let i of str){
-...
 }
 ``` 
-3.
+3. How does the array helper function reduce work?
+```
+function reverse(str) {
+  return str.split("").reduce((result, character) => {
+    return character + result;
+  }, "");
+}
+```
+4. Array helper methods
+```
+https://medium.com/@voonminghann/array-helper-methods-in-es6-412dbc3f845b
+```
 
 
