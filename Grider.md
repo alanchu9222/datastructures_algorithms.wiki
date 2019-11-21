@@ -1,0 +1,24 @@
+# 1 Getting started
+
+### What do they want?
+* My background: Side projects, Social contacts, Work experience.
+* Culture fit: personality check 
+* Can I code? - Engineering skills (MOST IMPORTANT QUALITY)
+* Easy to do...How?
+1. Take home project
+2. Pair programming on computer
+3. White boarding - Easiest skill to get better at (non stop practise)
+
+### Common questions
+1. fizzbuzz
+2. fibonacci (recursion) - memorized solution.
+Note: Complicated solutions are memorized - not realistic to work this out on the fly.
+Github repo: https://github.com/StephenGrider/AlgoCasts.git
+Note: jest reversestring/test.js --watch
+
+# 3 String Reversal
+1. Solution: arr.split('') arr.join('') arr.reverse
+2.
+3.
+
+
