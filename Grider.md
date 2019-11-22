@@ -66,3 +66,18 @@ function palindrome(str) {
     }
   }
 ```
+# 12 Recursion
+1. Identify the base case: when the return is going to happen.
+2. Identify the recursive call (with modified input argument)
+3. Example fibonacci
+```
+fibonacci = (n)=>{
+//base case
+if(n<2) {
+  return n;
+} else {
+  return (fibonacci(n-1)+fibonacci(n-2));
+}
+```
+4. 
+5. 
