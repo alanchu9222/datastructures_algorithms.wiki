@@ -79,5 +79,5 @@ if(n<2) {
   return (fibonacci(n-1)+fibonacci(n-2));
 }
 ```
-4. 
+4. ![](https://miro.medium.com/max/1200/1*LNBBacuaBFOVZXUV6VgEEg.png)
 5. 
