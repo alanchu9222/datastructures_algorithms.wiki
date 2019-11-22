@@ -69,7 +69,10 @@ function palindrome(str) {
 # 12 Recursion
 1. Identify the base case: when the return is going to happen.
 2. Identify the recursive call (with modified input argument)
-3. Example fibonacci
+
+# 16. Example fibonacci
+* This functions looks very slow... how do we speed it up? - INTERVIEW GUARANTEE
+* Use memoization
 ```
 fibonacci = (n)=>{
 //base case
