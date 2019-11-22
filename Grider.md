@@ -1,7 +1,8 @@
 # Most likely interview questions
-### Anagram (one in ten)
+### 1 Anagram (one in ten)
+### 2 Convert a string to alphanumeric lowercase with no spaces and punctuation - use regex
 
-# 1 Getting started
+# 1 Getting started 
 
 ### What do they want?
 * My background: Side projects, Social contacts, Work experience.
