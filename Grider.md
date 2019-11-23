@@ -27,7 +27,11 @@ class Tree {
 }
 ```
 ### 27 Binary Search Tree: How do you initialize the root node on a BST
-* This one is hard - must repeat
+* Error prone 
+1. Check to determine what is the return value - node or boolean
+2. Check to determine the node exists before passing it a value
+3. Return null if the search yields a negative result
+4. Call recursive function with a return: if the final output is a return value
 
 # 1 Getting started 
 
