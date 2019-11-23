@@ -26,6 +26,8 @@ class Tree {
   }
 }
 ```
+### 27 Binary Search Tree: How do you initialize the root node on a BST
+* This one is hard - must repeat
 
 # 1 Getting started 
 
