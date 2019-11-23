@@ -37,9 +37,9 @@ class Tree {
 2. Check to determine the node exists before passing it a value
 3. Return null if the search yields a negative result
 4. Call recursive function with a return: if the final output is a return value
+5. Always check that node exist on left or right hand side before running a recursive call on it
 
 * How to validate BST
-
 
 # 1 Getting started 
 
