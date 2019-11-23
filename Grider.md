@@ -83,5 +83,26 @@ if(n<2) {
   return (fibonacci(n-1)+fibonacci(n-2));
 }
 ```
+* Memoize to reduce execution time
+```
+function memoize(fn) {
+  let cache = {};
+  debugger;
+  return function(...args) {
+    if (cache[args]) {
+      return cache[args];
+    }
+    const result = fn.apply(this, args);
+    cache[args] = result;
+    return result;
+  };
+}
+function slowFib(n) {
+  if (n < 2) {
+    return n;
+  } else return fib(n - 1) + fib(n - 2);
+}
+const fib = memoize(slowFib);
+```
 4. ![](https://miro.medium.com/max/1200/1*LNBBacuaBFOVZXUV6VgEEg.png)
 5. 
