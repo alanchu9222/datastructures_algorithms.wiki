@@ -6,6 +6,13 @@
 1. Reuse functions
 2. Edge cases: empty list, index = 0, index out of bounds.
 3.
+### 25 Tree traversal (BFS) 108 - common interview question - how to print out the org chart
+* Note: neat trick - push multiple elements into array with spread operator
+```
+array.push(...node.children)
+```
+
+
 # 1 Getting started 
 
 ### What do they want?
