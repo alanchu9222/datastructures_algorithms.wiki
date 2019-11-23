@@ -26,7 +26,7 @@ class Tree {
   }
 }
 ```
-### 27 Binary Search Tree
+### 27 Binary Search Tree (very common question)
 * How do you initialize the root node on a BST
 1. Constructor produces a new node with a given value - that is the root node
 2. The tree is built by inserting data into the node
@@ -37,6 +37,9 @@ class Tree {
 2. Check to determine the node exists before passing it a value
 3. Return null if the search yields a negative result
 4. Call recursive function with a return: if the final output is a return value
+
+* How to validate BST
+
 
 # 1 Getting started 
 
