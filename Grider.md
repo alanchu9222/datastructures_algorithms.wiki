@@ -2,7 +2,7 @@
 ### 1 Anagram (one in ten)
 ### 2 Convert a string to alphanumeric lowercase with no spaces and punctuation - use regex
 ### 16 Recursion fibonacci - how to speed up this very slow algorithm (exponential complexity) - use memoization
-### 21 Linked list: Make suggestions about using insertAt(), removeAt, getAt() instead of x-first x-last.
+### 21 Linked list: Make suggestions about using insertAt(), removeAt(), getAt() instead of x-first x-last.
 1. Reuse functions
 2. Edge cases: empty list, index = 0, index out of bounds.
 3.
