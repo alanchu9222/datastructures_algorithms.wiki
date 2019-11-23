@@ -104,5 +104,11 @@ function slowFib(n) {
 }
 const fib = memoize(slowFib);
 ```
+# 21 Linked Lists
+* Or condition to handle edge case
+```
+    const prev = this.getAt(index - 1) || this.getLast();
+```
+
 4. ![](https://miro.medium.com/max/1200/1*LNBBacuaBFOVZXUV6VgEEg.png)
 5. 
