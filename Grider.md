@@ -56,11 +56,13 @@ function validate(node, min = null, max = null) {
 }
 ```
 ### Eventing Library
-* Usage of javascript object to stire events
+* Usage of javascript object to store events
 * Delete an item from the javascript object 
 ```
    delete this.events[eventName];
 ```
+* Always check that array exists before using it
+
 # 1 Getting started 
 
 ### What do they want?
