@@ -55,7 +55,12 @@ function validate(node, min = null, max = null) {
   return true;
 }
 ```
-
+### Eventing Library
+* Usage of javascript object to stire events
+* Delete an item from the javascript object 
+```
+   delete this.events[eventName];
+```
 # 1 Getting started 
 
 ### What do they want?
