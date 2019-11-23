@@ -11,7 +11,21 @@
 ```
 array.push(...node.children)
 ```
-
+```
+class Tree {
+  constructor() {
+    this.root = null;
+  }
+  traverseBF(fn) {
+    const array = [this.root];
+    while (array.length) {
+      const node = array.shift();
+      array.push(...node.children);
+      fn(node);
+    }
+  }
+}
+```
 
 # 1 Getting started 
 
