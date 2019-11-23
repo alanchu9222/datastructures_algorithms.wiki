@@ -39,7 +39,22 @@ class Tree {
 4. Call recursive function with a return: if the final output is a return value
 5. Always check that node exist on left or right hand side before running a recursive call on it
 
-* How to validate BST
+* How to validate BST (this one must memorize)
+```
+function validate(node, min = null, max = null) {
+  if (max != null && node.data > max) {
+    return false;
+  }
+  if (min != null && node.data < min) {
+    return false;
+  }
+  // validate left and right
+  if (node.left && !validate(node.left, min, node.data)) return false;
+  // validate right
+  if (node.right && !validate(node.right, node.data, max)) return false;
+  return true;
+}
+```
 
 # 1 Getting started 
 
