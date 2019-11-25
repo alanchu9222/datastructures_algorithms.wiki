@@ -21,5 +21,5 @@
 12. Matrix: 
 * Prone to errors with shifting the right row-col. Incrementing when loop is decrementing. Starting the numbers from zero when it should be one.
 13. Maxchar - use second loop to find the largest character. 
-14.
+14. Midpoint - Use: (fast.next && fast.next.next) instead of (fast.next.next && fast.next)
 15.
