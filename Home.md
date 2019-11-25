@@ -25,6 +25,7 @@
 2. [DP and Recursion](https://github.com/alanchu9222/datastructures_algorithms/wiki/DP_Recursion)
 3. [Trees and Graphs](https://github.com/alanchu9222/datastructures_algorithms/wiki/TreesGraphs)
 4. [Linked List](https://github.com/alanchu9222/datastructures_algorithms/wiki/LinkedLists)
+5. [GriderPractice](https://github.com/alanchu9222/datastructures_algorithms/wiki/GriderPractice)
 
 * [All Solutions](https://github.com/dear-lizhihua/LeetCode-JavaScript-2)
 * [Kevin N - solve it in 30 mins](https://www.youtube.com/watch?v=iGFnsuMeUQY&t=89s)
