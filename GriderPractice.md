@@ -6,7 +6,8 @@
 * Pass. Need more speed and confidence.
 4. Chunk
 * Pass. Use for. Don't use while loop. 
-5.
+5. Circular list
+* Pass
 6.
 7.
 8.
