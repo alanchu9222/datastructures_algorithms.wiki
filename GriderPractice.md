@@ -1,5 +1,13 @@
-### Anagrams
+1. Anagrams
 * Error-note. Regular expression brackets and modifiers 
-### BST
+2. BST
 * Error-note. Check left twice: one with node, one without node. Same for right side. 
-### Capitalize
+3. Capitalize
+* Pass. Need more speed and confidence.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
