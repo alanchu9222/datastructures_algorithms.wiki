@@ -10,7 +10,16 @@
 * Error - Put the comparison after the pointer increment - Otherwise I will return a true every single time (step one is referring to the same node)
 6. Eventing
 * Error - to delete a property in the object. Use the delete operator. The item to delete is object.property e.g. event[eventName]
-7.
+7. Iterative solution - good to run everyday (alertness test) - I made some fundamental errors in iterative solution
+* Error - did not push into array in the loop. The fibnacci components was using n as index instead of i. (silly mistakes)
+* Recursive solution - more confidence needed
+* Skip memoize function - too hard
+8. Fizz buzz - careless: the range was 1 to n (i assumed 0 to n-1), the output was fizzbuzz, i assumed fizzBuzz
+9. From last - successful recall - keep up the practise
+10. Level width - must draw out the algorithm. then begin coding.
+11. Level width: The counter for final level is not handled in the loop. Must handle outside of the loop.
+12. Matrix: 
+* Optimized recursive solution
 8.
 9.
 10.
