@@ -19,7 +19,7 @@
 10. Level width - must draw out the algorithm. then begin coding.
 11. Level width: The counter for final level is not handled in the loop. Must handle outside of the loop.
 12. Matrix: 
-* Optimized recursive solution
-8.
+* Prone to errors with shifting the right row-col. Incrementing when loop is decrementing. Starting the numbers from zero when it should be one.
+8. 
 9.
 10.
