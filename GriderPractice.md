@@ -4,7 +4,8 @@
 * Error-note. Check left twice: one with node, one without node. Same for right side. 
 3. Capitalize
 * Pass. Need more speed and confidence.
-4.
+4. Chunk
+* Pass. Use for. Don't use while loop. 
 5.
 6.
 7.
