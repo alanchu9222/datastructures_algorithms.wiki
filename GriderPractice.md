@@ -20,6 +20,6 @@
 11. Level width: The counter for final level is not handled in the loop. Must handle outside of the loop.
 12. Matrix: 
 * Prone to errors with shifting the right row-col. Incrementing when loop is decrementing. Starting the numbers from zero when it should be one.
-8. 
-9.
-10.
+13. Maxchar - use second loop to find the largest character. 
+14.
+15.
