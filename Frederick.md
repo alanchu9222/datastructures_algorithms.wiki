@@ -24,3 +24,9 @@
 * --- Reduce the size of the code
 * --- Server side rendering 
 * --- Use caching/localstorage
+
+* Junior Code Test - loyalty - long term - responsive design
+1. Get todo
+2. Add to the list
+3. No refreshing of web page - vanilla JS
+4. No React
