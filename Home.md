@@ -14,6 +14,8 @@
 4. [Benchmark Aussie Style](https://github.com/alanchu9222/datastructures_algorithms/wiki/Aussie-Style)
 5. [Grider](https://github.com/alanchu9222/datastructures_algorithms/wiki/Grider)
 6. [Top 10 Javascript Questions](https://github.com/alanchu9222/datastructures_algorithms/wiki/TrickQuestions)
+7. [FreeSwitch](https://github.com/alanchu9222/datastructures_algorithms/wiki/FreeSwitch)
+8. [AWS_IOT](https://github.com/alanchu9222/datastructures_algorithms/wiki/AWS_IOT)
 
 # Portfolio Review
 1. [Portfolio](https://github.com/alanchu9222/datastructures_algorithms/wiki/Portfolio)
