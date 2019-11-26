@@ -165,6 +165,9 @@ display: none | inline | block | inline-block
 * Closure
 * Prototypical Inheritance
 * ES6 Classes
-* Currying
+* Currying 
+```
+
+```
 * Hoisting
 ### 5 Simple Whiteboarding (refer Grider)
