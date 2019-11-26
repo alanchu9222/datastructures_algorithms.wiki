@@ -20,4 +20,22 @@ hellohellohello
 ```
 String.prototype.repeatify = function(count){ return this.repeat(count);}
 ```
-* 
+### 3 Hoisting
+```
+function test() {
+   console.log(a);
+   console.log(foo());
+   
+   var a = 1;
+   function foo() {
+      return 2;
+   }
+}
+test();
+```
+* What is the output?
+* Solution
+```
+undefined and 2
+```
+### 4 
