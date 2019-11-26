@@ -23,8 +23,11 @@ console.log("step 1");
 setTimeout(()=>{console.log("hello)},2000)
 console.log("step 2");
 ```
-6. 
-
+6. How to determine if something is an array.
+* myArray.constructor === Array
+7. What is a higher order function:
+* Example: a closure is a HOC
+8. 
 
 # Sure to be asked Questions
 ### 1 Scope
