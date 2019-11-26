@@ -92,4 +92,12 @@ div > p { ... }
 div + p { ... }
 div ~ p { ... }
 ```
+* Box Sizing
+```
+box-sizing: content-box | border-box
+
+- content box = content only
+- border box = content + padding + border
+```
+
 * What is the Box Model
