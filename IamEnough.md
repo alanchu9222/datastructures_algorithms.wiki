@@ -1,7 +1,15 @@
 # The job market
 * [2019 article on js](https://www.sitepoint.com/5-typical-javascript-interview-exercises/)
 ```
-JavaScript developers are in high demand in the IT world. If this is the role that best expresses your knowledge, you have a lot of opportunities to change the company you work for and increase your salary. But before you are hired by a company, you have to demonstrate your skills in order to pass the interview process. In this article I’ll show you 5 typical questions asked for a front end job to test the JavaScript skills of the candidate and their relative solutions. It’ll be fun!
+JavaScript developers are in high demand in the IT world. 
+If this is the role that best expresses your knowledge, 
+you have a lot of opportunities to change the company you 
+work for and increase your salary. But before you are hired 
+by a company, you have to demonstrate your skills in order 
+to pass the interview process. In this article I’ll show you 
+5 typical questions asked for a front end job to test the 
+JavaScript skills of the candidate and their relative solutions. 
+It’ll be fun!
 ``` 
 * [Demand in 2019 - Tight](https://www.comptia.org/content/research/it-industry-trends-analysis)
 ```
