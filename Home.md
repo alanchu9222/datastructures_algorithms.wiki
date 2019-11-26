@@ -17,7 +17,7 @@
 7. [FreeSwitch](https://github.com/alanchu9222/datastructures_algorithms/wiki/FreeSwitch)
 8. [AWS_IOT](https://github.com/alanchu9222/datastructures_algorithms/wiki/AWS_IOT)
 9. [ProgressBar](https://github.com/alanchu9222/datastructures_algorithms/wiki/ProgressBar)
-10. [ProgressBar](https://github.com/alanchu9222/datastructures_algorithms/wiki/TodoList)
+10. [TodoList](https://github.com/alanchu9222/datastructures_algorithms/wiki/TodoList)
 
 # Portfolio Review
 1. [Portfolio](https://github.com/alanchu9222/datastructures_algorithms/wiki/Portfolio)
@@ -31,7 +31,6 @@
 3. [Trees and Graphs](https://github.com/alanchu9222/datastructures_algorithms/wiki/TreesGraphs)
 4. [Linked List](https://github.com/alanchu9222/datastructures_algorithms/wiki/LinkedLists)
 5. [GriderPractice](https://github.com/alanchu9222/datastructures_algorithms/wiki/GriderPractice)
-
 * [All Solutions](https://github.com/dear-lizhihua/LeetCode-JavaScript-2)
 * [Kevin N - solve it in 30 mins](https://www.youtube.com/watch?v=iGFnsuMeUQY&t=89s)
 5. Problems Outside of Scope
