@@ -20,6 +20,7 @@
 10. [TodoList](https://github.com/alanchu9222/datastructures_algorithms/wiki/TodoList)
 11. [Frederick](https://github.com/alanchu9222/datastructures_algorithms/wiki/Frederick)
 12. [General](https://github.com/alanchu9222/datastructures_algorithms/wiki/General)
+13. [Currying](https://github.com/alanchu9222/datastructures_algorithms/wiki/Currying)
 
 # Portfolio Review
 1. [Portfolio](https://github.com/alanchu9222/datastructures_algorithms/wiki/Portfolio)
