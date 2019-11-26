@@ -1,4 +1,5 @@
-* [5 interview questions](https://www.sitepoint.com/5-typical-javascript-interview-exercises/)
+* [5 Javascript questions](https://www.sitepoint.com/5-typical-javascript-interview-exercises/)
+* [5 Front End Questions - Erik](https://www.youtube.com/watch?v=z6cvj6cMIr0&t=14)
 # Sure to be asked Questions
 ### 1 Scope
 ```
@@ -66,3 +67,28 @@ console.log(test());
 ```
 console.log(test.call(obj.prop));
 ```
+
+# 5 Front End Questions - Always asked
+### What are the Life Cycle Hooks
+* componentDidMount, componentWillMount
+* componentDidUpdate, componentWillUpdate, componentWillUnmount
+### CSS 
+* Name three types of CSS Selectors:
+```
+p.nth-child(2) { ... }
+p.first-child { ... }
+p.nth-child(2) { ... }
+```
+* Combinators for selectors
+```
+descendant selector (space)
+child selector (>) --- 
+adjacent sibling selector (+) --- immediate sibling
+general sibling selector (~) --- all siblings
+
+div p { ... }
+div > p { ... }
+div + p { ... }
+div ~ p { ... }
+```
+* What is the Box Model
