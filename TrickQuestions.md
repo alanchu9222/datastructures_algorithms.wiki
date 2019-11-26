@@ -27,7 +27,19 @@ console.log("step 2");
 * myArray.constructor === Array
 7. What is a higher order function:
 * Example: a closure is a HOC
-8. 
+* Example: array functions: map, reduce,filter
+8. Whats the diff between an array and an array like object
+* Array like object does not have the "standard array methods"
+* To create an array from array-like object 
+```
+var myArray = Array.from(arrayLikeObject) 
+``` 
+9. What is type coercion
+* var result = 1+"3" <-----------number
+* var = "Hello" + 8 <------------string
+10. What is the diff between two way data binding and one way data flow?
+* 2 way: The UI and the Data Model: when one changes, the other gets update. Works both ways.
+* 1 way: the data model is the single source of truth. The UI is controlled by the data model.
 
 # Sure to be asked Questions
 ### 1 Scope
