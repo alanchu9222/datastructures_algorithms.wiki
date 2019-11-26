@@ -16,6 +16,8 @@
 6. [Top 10 Javascript Questions](https://github.com/alanchu9222/datastructures_algorithms/wiki/TrickQuestions)
 7. [FreeSwitch](https://github.com/alanchu9222/datastructures_algorithms/wiki/FreeSwitch)
 8. [AWS_IOT](https://github.com/alanchu9222/datastructures_algorithms/wiki/AWS_IOT)
+9. [ProgressBar](https://github.com/alanchu9222/datastructures_algorithms/wiki/ProgressBar)
+10. [ProgressBar](https://github.com/alanchu9222/datastructures_algorithms/wiki/TodoList)
 
 # Portfolio Review
 1. [Portfolio](https://github.com/alanchu9222/datastructures_algorithms/wiki/Portfolio)
