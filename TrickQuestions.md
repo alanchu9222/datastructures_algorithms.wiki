@@ -4,6 +4,7 @@
 * Note: Its ok if you don't know - its a huge topic - nobody knows everything
 * Note: Its ok to say - i think it works like this (if not too sure)
 * [Supplementary Video](https://www.youtube.com/watch?v=mhZWi9tSy44&t=45)
+### Really Good top 10 questions
 1. What is Scope? - Global is accessible everywhere. Local scope - accessible in the function.
 2. What is Hoisting? - The function and variable is hoisted to the top. When executing the code.
 * NOTE!!! - function declarations are hoisted, function expressions are not!!! (var f1 = function(){console.log("hello world")}
@@ -22,7 +23,9 @@ console.log("step 1");
 setTimeout(()=>{console.log("hello)},2000)
 console.log("step 2");
 ```
-6.  
+6. 
+
+
 # Sure to be asked Questions
 ### 1 Scope
 ```
