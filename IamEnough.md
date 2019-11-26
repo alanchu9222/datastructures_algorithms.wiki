@@ -1,3 +1,8 @@
+# My Value to the Team
+1. Product and System Design > 10 years (Motorola, Intel, BAE Systems)
+2. Industry processes - waterfall - agile - SDLC - V-Model
+3. Current focus - Serverless Architectures (React-Redux-Cloud Computing)
+
 # The job market
 * [2019 article on js](https://www.sitepoint.com/5-typical-javascript-interview-exercises/)
 ```
