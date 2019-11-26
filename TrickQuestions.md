@@ -3,7 +3,26 @@
 * Note: @7.00 minutes: small shops don't ask hard questions
 * Note: Its ok if you don't know - its a huge topic - nobody knows everything
 * Note: Its ok to say - i think it works like this (if not too sure)
-
+* [Supplementary Video](https://www.youtube.com/watch?v=mhZWi9tSy44&t=45)
+1. What is Scope? - Global is accessible everywhere. Local scope - accessible in the function.
+2. What is Hoisting? - The function and variable is hoisted to the top. When executing the code.
+* NOTE!!! - function declarations are hoisted, function expressions are not!!! (var f1 = function(){console.log("hello world")}
+3. [!!!@2.45!!!] What is a closure - an inner function that has access to variables of the outer function.
+* Example: a higher order function, takes an input parameter and returns a function that encapsulates the input parameter.
+* Example: Hello function is returned with the name encapsulated during its creation.
+* Note: Inner function refers to the function inside the higher order function that is returned
+4. [!!!!!@2.58!!!!!] What is Functional Programming - refers to using Pure Functions that avoid shared state, mutating data and side effects. It is declarative rather than imperative.
+* Shared State - when two functions share a state, the state becomes unpredictable. In a PURE FUNCTION, the functions make a copy of the global object and mutate the copy of the object. The output always the same for the same input.
+* Side Effect - any change that affects the outside world.
+* Declarative - no description of control flow. Imperative - has description of control flow.
+5. What is the difference between synchronous code and asynchronous code.
+* Synchronous code is blocking. Asynchronous code is not blocking. Asynchronous code relies on callbacks that get called when the process is finished.
+```
+console.log("step 1");
+setTimeout(()=>{console.log("hello)},2000)
+console.log("step 2");
+```
+6.  
 # Sure to be asked Questions
 ### 1 Scope
 ```
