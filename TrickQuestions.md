@@ -75,9 +75,10 @@ console.log(test.call(obj.prop));
 ### CSS 
 * Name three types of CSS Selectors:
 ```
-p.nth-child(2) { ... }
-p.first-child { ... }
-p.nth-child(2) { ... }
+Select the nth element of the parent for <p>
+p:nth-child(2) { ... }
+p:first-child { ... }
+p:nth-child(2) { ... }
 ```
 * Combinators for selectors
 ```
