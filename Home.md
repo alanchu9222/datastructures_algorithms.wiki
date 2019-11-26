@@ -18,6 +18,7 @@
 8. [AWS_IOT](https://github.com/alanchu9222/datastructures_algorithms/wiki/AWS_IOT)
 9. [ProgressBar](https://github.com/alanchu9222/datastructures_algorithms/wiki/ProgressBar)
 10. [TodoList](https://github.com/alanchu9222/datastructures_algorithms/wiki/TodoList)
+11. [Frederick](https://github.com/alanchu9222/datastructures_algorithms/wiki/Frederick)
 
 # Portfolio Review
 1. [Portfolio](https://github.com/alanchu9222/datastructures_algorithms/wiki/Portfolio)
