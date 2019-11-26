@@ -1,5 +1,9 @@
 * [5 Javascript questions](https://www.sitepoint.com/5-typical-javascript-interview-exercises/)
 * [5 Front End Questions - Erik](https://www.youtube.com/watch?v=z6cvj6cMIr0&t=14)
+* Note: @7.00 minutes: small shops don't ask hard questions
+* Note: Its ok if you don't know - its a huge topic - nobody knows everything
+* Note: Its ok to say - i think it works like this (if not too sure)
+
 # Sure to be asked Questions
 ### 1 Scope
 ```
@@ -69,10 +73,10 @@ console.log(test.call(obj.prop));
 ```
 
 # 5 Front End Questions - Always asked
-### What are the Life Cycle Hooks
+### 1 What are the Life Cycle Hooks
 * componentDidMount, componentWillMount
 * componentDidUpdate, componentWillUpdate, componentWillUnmount
-### CSS 
+### 2 CSS 
 * Name three types of CSS Selectors:
 ```
 Select the nth element of the parent for <p>
@@ -99,5 +103,31 @@ box-sizing: content-box | border-box
 - content box = content only
 - border box = content + padding + border
 ```
+* Display
+```
+display: none | inline | block | inline-block
 
+```
 * What is the Box Model
+
+### 3 Javasript
+* Promise
+1. What is a Promise? An object that returns a value in the future
+2. What are the states of Promise? States of the Promise: fulfilled(then), pending, rejected(catch)
+3. What is the use of Async? Used to indicate a function is asynchronous and contains "promises"
+4. What is await? used only in Async function. To indicate that a promise is expected.
+5. What is a callback? A function passed as an argument into a Higher Order Function
+6. What is a HOC? A function that accepts functions as arguments or returns a function
+
+### 3 Javasript
+* Scoping
+1. Var - function scope (or global)
+2. Let/Const has block scoping
+3. Const is mutable (the reference is immutable)
+### 4 Javascript Others
+* Closure
+* Prototypical Inheritance
+* ES6 Classes
+* Currying
+* Hoisting
+### 5 Simple Whiteboarding (refer Grider)
