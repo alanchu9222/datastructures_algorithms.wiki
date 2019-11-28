@@ -1,4 +1,10 @@
 # My Value to the Team
+### Build Personal Brand - Integrity
+1. 
+2. 
+3. 
+* [BRAND IDENTITY](https://youtu.be/s3B7OeEHGRo)
+
 ### Every interview is an opportunity to find a fit for my unique brand Identity
 1. Product and System Design > 10 years (Motorola, Intel, BAE Systems)
 2. Industry processes - waterfall - agile - SDLC - V-Model
