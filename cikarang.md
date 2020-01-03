@@ -23,3 +23,4 @@ needs to be lifted, more would be the wattage rating.
 * [Wiring up the VFD](https://www.vfds.com/blog/how-to-wire-a-vfd)
 # Modbus - USB
 * [Modbus-USB](https://www.youtube.com/watch?v=aWE05ZNZNXw&yt=243)
+* [Modscan software](https://www.youtube.com/watch?v=STBX1Nc2I0s)
