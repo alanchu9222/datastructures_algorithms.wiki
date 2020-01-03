@@ -1,3 +1,8 @@
+# New Projects
+1. [Cikarang Controller](https://github.com/alanchu9222/datastructures_algorithms/wiki/cikarang)
+2. [Back Testing Platform](https://github.com/alanchu9222/datastructures_algorithms/wiki/backtesting)
+3. [IOT Website](https://github.com/alanchu9222/datastructures_algorithms/wiki/iot_website)
+
 # Focus on the Goal
 * My goal is Full Stack Engineer
 * I am expected to be able to use a queue, stack, linked list, arrays, etc
