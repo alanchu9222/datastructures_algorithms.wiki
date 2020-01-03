@@ -14,3 +14,5 @@ in from the source would be 1000/0.8 = 1.25kW.
 This verifies the aforementioned fact that higher the rate with which the weight 
 needs to be lifted, more would be the wattage rating.
 ```
+* 5 kW can lift 500kg for above example
+* 
