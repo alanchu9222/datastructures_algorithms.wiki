@@ -26,3 +26,5 @@ needs to be lifted, more would be the wattage rating.
 * [Modscan software](https://www.youtube.com/watch?v=STBX1Nc2I0s)
 * [Configure VFD for modbus rs485](https://www.youtube.com/watch?v=Yst9iJ6xfgc)
 * [ATO VFD](https://www.ato.com/single-phase-to-three-phase-vfd)
+# Raspberry Pi
+* [Modbus Interface](https://www.instructables.com/id/How-to-Use-Modbus-With-Raspberry-Pi/)
