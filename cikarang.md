@@ -15,4 +15,7 @@ This verifies the aforementioned fact that higher the rate with which the weight
 needs to be lifted, more would be the wattage rating.
 ```
 * 5 kW can lift 500kg for above example
-* 
+# What is a 3 phase ac motor
+* 3 phase induction motor
+* Power is transferred from stator to the rotor though induction
+* [ABB VFD](https://www.youtube.com/watch?v=JDJ65sOdt0g)
