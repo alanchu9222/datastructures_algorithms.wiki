@@ -20,3 +20,4 @@ needs to be lifted, more would be the wattage rating.
 * Power is transferred from stator to the rotor though induction
 * [ABB VFD](https://www.youtube.com/watch?v=JDJ65sOdt0g)
 * [VFD 101](https://www.youtube.com/watch?v=YA-6TNhFsE4)
+* [Wiring up the VFD](https://www.vfds.com/blog/how-to-wire-a-vfd)
