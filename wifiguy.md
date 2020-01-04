@@ -7,3 +7,19 @@
 6.
 7.
 8.
+
+# Unique Selling Proposition
+1. AirBNB - 
+2. Old Folks - security, accessibility
+3. 
+
+# What do I want to install
+1. Automated blinds
+2. Smart locks
+3. Wi-fi Extenders
+4. CCTV
+5. Lighting control system
+6. Sprinkler system
+7.
+8.
+9.
