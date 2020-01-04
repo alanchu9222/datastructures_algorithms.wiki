@@ -9,7 +9,7 @@
 2. ($500) Advanced Security Package - cctv doorbell, automated lock (I can do it for half the price of a locksmith).
 3. ($250) Home Automation Package - security sensors, remote control, appliance control, temperature control, mood lighting.
 4. ($200) Save money package - basic lighting, voice control - google home mini
-
+* Smart smoke detectors.
 * Earn $100 an hour means make $2000/week with 20 hours a week. or $80k/year full time work.
 
 # New Projects
