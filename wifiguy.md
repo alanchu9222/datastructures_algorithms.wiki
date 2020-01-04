@@ -45,10 +45,14 @@
 3. Blinds
 4. Garage Door
 5. Irrigation
+5. Alexa/Google Home
+
+# Objective - to align with the 2020 technology trend
+1. 5G
+2. IOT
+3. AI - Machine learning
 
 # Business Plan
-1.
-2.
-3.
-4.
-5.
+1. Sales Goals - I will make 40k next year - be in profit in 6 to 8 months
+2. Business Expansion Goal - Turn over 500k/year with less than 20hrs a week: employ up to two workers
+3. Business Expansion Goal - Restaurant Point of Sale/Delivery/Payments. Factory Automation
