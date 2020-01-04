@@ -1,3 +1,9 @@
+# TOP TO DO NOW
+1. Build 3 mock ups
+2. Write 3 SOPs
+3. Build Website
+4. SOP for completing one transaction
+
 # Equipment Required
 1. Van
 2. Cables
