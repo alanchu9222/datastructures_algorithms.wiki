@@ -1,9 +1,19 @@
 # MOCKUP - materials - visualize the demo
-1. Sensor to App - 
-2. Retrofit downlights - 
-3. Voice Control of - TV/Aircond
-4. 
-5. 
+1. Use Case 1: Sensor to App - Retrofit downlights - control based on sensor inputs (or switch)
+2. Use Case 2: Voice Control of - TV/Aircond/lights/Fan/Blinds
+3. Use Case 3: Mood Lighting
+4. Use Case 4: 360eye Camera
+5. Use Case 5: Lock - build a mock door
+
+* Create SOP
+* Cost $1000
+
+# MOCKUP - project plan
+1. Buy Mi sensor kit/Universal IR/Yeelight Smart Bulb
+2.
+3.
+4
+5.
 
 # TOP REFERENCES
 1. [The Ambient](https://www.the-ambient.com/guides/best-xiaomi-smart-home-cheap-devices-1026)
