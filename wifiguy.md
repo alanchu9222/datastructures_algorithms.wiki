@@ -6,6 +6,7 @@
 3. Use Case 3: Mood Lighting
 4. Use Case 4: Doorbell/wificam
 5. Use Case 5: Lock - build a mock door
+6. Use Case 6: Garage door opener
 
 * Create SOP
 * Cost $1000
