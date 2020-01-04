@@ -1,3 +1,9 @@
+# TOP REFERENCES
+1. [THe Ambient](https://www.the-ambient.com/guides/best-xiaomi-smart-home-cheap-devices-1026)
+2.
+3.
+
+
 # TOP TO DO NOW
 1. Build 3 mock ups
 2. Write 3 SOPs
