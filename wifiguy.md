@@ -34,4 +34,4 @@
 # Getting started
 1. Buy sample products - thermostat, lighting, door and window sensors, blinds.
 2. Test my technical ability and product knowledge
-3.
+3. Build mockups: door, windows, frames.
