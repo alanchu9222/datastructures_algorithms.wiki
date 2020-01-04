@@ -14,6 +14,15 @@
 * There is a large population that is not knowledgeable about the technology - it is changing very fast (i fill the role as an educator/consultant and advisor) 
 * As a trusted advisor - i can continuously get more and more sales
 
+### Forgetful people
+1. Did I lock the door??? - install electronic lock
+2. Did I turn off the stove???
+3. Did I close the window??? - script to indicate house is secure
+4. Is there an intruder??? - Alarms trigger when camera/motion sensor detects an intruder
+5. Is there an intruder??? - Alarms trigger when doors and windows opened
+6. The house is three modes - house empty. day mode. night mode.
+7. CCTV in the house to turn on when motion detected.
+
 # Top market needs
 1. Control their home’s lighting.
 2. Adjust the internal temperature of their homes.
