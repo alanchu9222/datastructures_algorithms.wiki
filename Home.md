@@ -24,6 +24,7 @@
 7. CCTV in the house to turn on when motion detected.
 8. Is the garden dry? Turn on the sprinkler
 9. Am I too tired to go an open all the curtains: unlock the door - (old age)
+10. Am I too lazy to turn on/off the lights.
 
 # Top market needs
 1. Control their home’s lighting.
