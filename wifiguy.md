@@ -1,7 +1,7 @@
-# SAMPLE PRODUCTS
-1. 
-2. 
-3. 
+# MOCKUP - materials - visualize the demo
+1. Sensor to App - 
+2. Retrofit downlights - 
+3. Voice Control of - TV/Aircond
 4. 
 5. 
 
@@ -9,7 +9,7 @@
 1. [The Ambient](https://www.the-ambient.com/guides/best-xiaomi-smart-home-cheap-devices-1026)
 2. [Ho Ho Gadget](https://www.gumtree.com.au/s-ad/mitcham/building-materials/loghome-lh300-sn-smart-digital-electronic-deadbolt-door-lock-pass/1229086165)
 3. [Ho ho gadget](https://hohogadget.com.au/)
-
+4. [Best Automation Apps](https://www.thinklions.com/blog/best-home-automation-apps/#4_Nest_The_App_That_Protects_Your_Home_Completely)
 
 # TOP TO DO NOW
 1. Build 3 mock ups
