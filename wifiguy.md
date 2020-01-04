@@ -22,6 +22,6 @@
 6. Sprinkler system
 7. Garage door
 8. Industrial Automation
-9.
+9. Wi-fi extenders
 
 # 
