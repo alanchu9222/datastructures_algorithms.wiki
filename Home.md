@@ -1,8 +1,9 @@
 # The Big Why
 ### HOW AM I HELPING
-1. You can save money - go for the save money package
-2. You can automate your house - show the checklist of what problems they want solved - and solve it
-3. 
+1. You can save money (lower energy bills) - go for the save money package
+2. You can automate your house (when you are at home)- show the checklist of what problems they want solved - and solve it
+3. You can check the condition of the house (when you are away) - on holiday/landlord/airbnb
+4. You can watch your child or your dog when you are not busy away from them.
 
 ### My Offering
 1. ($250) Basic Security Package - cctv doorbell, remote monitoring. 
