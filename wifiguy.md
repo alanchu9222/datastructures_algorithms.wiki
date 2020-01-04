@@ -13,6 +13,11 @@
 * Business Case: Automate the motel. Light-bulbs. Soap Dispensers. Thermostats. 
 * Cost $1000
 
+# Air BNB Property Management system
+1. [AirBNB Property Management System](https://blog.capterra.com/the-5-most-popular-hotel-management-software-solutions-for-small-hotels-compared/)
+2.
+3.
+
 # Shopping List
 1. [5 in 1 Security](https://www.gearbest.com/home-smart-improvements/pp_3007344665599536.html?wid=2000001)
 2. [Yeelight Smartbulb](https://www.gearbest.com/digital-camera/pp_009456127895.html?wid=1433363#goodsDetail)
