@@ -10,6 +10,7 @@
 
 * Create SOP
 * Business Case: Yeelight - save money - fancy features - last 20+ years
+* Business Case: Automate the motel. Light-bulbs. Soap Dispensers. Thermostats. 
 * Cost $1000
 
 # Shopping List
