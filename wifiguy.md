@@ -20,6 +20,8 @@
 4. CCTV
 5. Lighting control system
 6. Sprinkler system
-7.
-8.
+7. Garage door
+8. Industrial Automation
 9.
+
+# 
