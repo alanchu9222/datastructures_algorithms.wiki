@@ -7,7 +7,8 @@
 # New Projects
 1. [Cikarang Controller](https://github.com/alanchu9222/datastructures_algorithms/wiki/cikarang)
 2. [Back Testing Platform](https://github.com/alanchu9222/datastructures_algorithms/wiki/backtesting)
-3. [Wifi Guy](https://github.com/alanchu9222/datastructures_algorithms/wiki/wifiguy)
+3. [Home Wifi Guy](https://github.com/alanchu9222/datastructures_algorithms/wiki/wifiguy)
+4. [AWS Architect](https://github.com/alanchu9222/datastructures_algorithms/wiki/awsarchitect)
 
 # Focus on the Goal
 * My goal is Full Stack Engineer
