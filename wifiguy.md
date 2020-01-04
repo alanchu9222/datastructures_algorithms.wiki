@@ -40,7 +40,7 @@
 4. [Best Automation Apps](https://www.thinklions.com/blog/best-home-automation-apps/#4_Nest_The_App_That_Protects_Your_Home_Completely)
 5. [Smartbulbs](https://justclickappliances.com/philips-hue-vs-xiaomi-yeelight-differences/)
 6. [Yeelight Google Home](https://www.youtube.com/watch?v=f29N7VF7amg&yt=429)
-
+7. [Trends - 50B industry](https://www.ironpaper.com/webintel/articles/smart-home-market-size-trends-projections/)
 # TOP TO DO NOW
 1. Build 3 mock ups
 2. Write 3 SOPs
