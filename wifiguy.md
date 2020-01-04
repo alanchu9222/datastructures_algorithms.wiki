@@ -40,6 +40,7 @@
 4. [Best Automation Apps](https://www.thinklions.com/blog/best-home-automation-apps/#4_Nest_The_App_That_Protects_Your_Home_Completely)
 5. [Smartbulbs](https://justclickappliances.com/philips-hue-vs-xiaomi-yeelight-differences/)
 6. [Yeelight Google Home](https://www.youtube.com/watch?v=f29N7VF7amg&yt=429)
+
 # TOP TO DO NOW
 1. Build 3 mock ups
 2. Write 3 SOPs
@@ -47,10 +48,10 @@
 4. SOP for completing one transaction
 
 # Equipment Required
-1. Van
+1. Van - use van from sailow (plus ladder)
 2. Cables
 3. Hubs and switches
-4.
+4. 
 5.
 6.
 7.
