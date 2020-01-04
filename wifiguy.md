@@ -41,6 +41,7 @@
 5. [Smartbulbs](https://justclickappliances.com/philips-hue-vs-xiaomi-yeelight-differences/)
 6. [Yeelight Google Home](https://www.youtube.com/watch?v=f29N7VF7amg&yt=429)
 7. [Trends - 50B industry](https://www.ironpaper.com/webintel/articles/smart-home-market-size-trends-projections/)
+
 # TOP TO DO NOW
 1. Build 3 mock ups
 2. Write 3 SOPs
@@ -94,7 +95,7 @@
 3. Blinds
 4. Garage Door
 5. Irrigation
-5. Alexa/Google Home
+6. Alexa/Google Home
 
 # Objective - to align with the 2020 technology trend
 1. 5G
