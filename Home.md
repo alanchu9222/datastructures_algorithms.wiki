@@ -11,6 +11,8 @@
 4. ($200) Save money package - basic lighting, voice control - google home mini
 * Smart smoke detectors.
 * Earn $100 an hour means make $2000/week with 20 hours a week. or $80k/year full time work.
+* There is a large population that is not knowledgeable about the technology - it is changing very fast (i fill the role as an educator/consultant and advisor) 
+* As a trusted advisor - i ca continuously get more and more sales
 
 # New Projects
 1. [Cikarang Controller](https://github.com/alanchu9222/datastructures_algorithms/wiki/cikarang)
