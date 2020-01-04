@@ -9,6 +9,7 @@
 6. Use Case 6: Garage door opener
 
 * Create SOP
+* Business Case: Yeelight - save money - fancy features - last 20+ years
 * Cost $1000
 
 # Shopping List
