@@ -11,6 +11,7 @@
 * Create SOP
 * Business Case: Yeelight - save money - fancy features - last 20+ years
 * Business Case: Automate the motel. Light-bulbs. Soap Dispensers. Thermostats. 
+* Business case: Doorbell security camera - for motel security
 * Cost $1000
 
 # Air BNB Property Management system
@@ -21,8 +22,8 @@
 # Shopping List
 1. [5 in 1 Security](https://www.gearbest.com/home-smart-improvements/pp_3007344665599536.html?wid=2000001)
 2. [Yeelight Smartbulb](https://www.gearbest.com/digital-camera/pp_009456127895.html?wid=1433363#goodsDetail)
-3. [Google Home mini]() 
-4.
+3. [Google Home mini from Gumtree]() 
+4. [Camera Doorbell from Bang good](https://www.banggood.com/ANYTEK-2019-NEW-B50-Wireless-WiFi-Intercom-Video-Doorbell-Camera-Set-Smart-APP-Control-Door-Bell-Camera-with-Video-Night-Vision-p-1476905.html?rmmds=detail-left-hotproducts__6&ID=6223002&cur_warehouse=CN)
 5.
 
 # MOCKUP - project plan
