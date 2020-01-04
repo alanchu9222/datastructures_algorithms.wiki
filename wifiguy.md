@@ -1,4 +1,6 @@
+
 # MOCKUP - materials - visualize the demo
+* What problems do people have??? What am I solving??? What is the value of these solutions - want max value to client and maximum return to installer.
 1. Use Case 1: Sensor to App - Retrofit downlights - control based on sensor inputs (or switch)
 2. Use Case 2: Voice Control of - TV/Aircond/lights/Fan/Blinds
 3. Use Case 3: Mood Lighting
@@ -7,6 +9,13 @@
 
 * Create SOP
 * Cost $1000
+
+# Shopping List
+1. [5 in 1 Security](https://www.gearbest.com/home-smart-improvements/pp_3007344665599536.html?wid=2000001)
+2. [Yeelight Smartbulb]()
+3.
+4.
+5.
 
 # MOCKUP - project plan
 1. Buy Mi sensor kit/Universal IR/Yeelight Smart Bulb
@@ -20,6 +29,7 @@
 2. [Ho Ho Gadget](https://www.gumtree.com.au/s-ad/mitcham/building-materials/loghome-lh300-sn-smart-digital-electronic-deadbolt-door-lock-pass/1229086165)
 3. [Ho ho gadget](https://hohogadget.com.au/)
 4. [Best Automation Apps](https://www.thinklions.com/blog/best-home-automation-apps/#4_Nest_The_App_That_Protects_Your_Home_Completely)
+5. [Smartbulbs](https://justclickappliances.com/philips-hue-vs-xiaomi-yeelight-differences/)
 
 # TOP TO DO NOW
 1. Build 3 mock ups
