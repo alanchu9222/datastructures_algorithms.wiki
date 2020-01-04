@@ -44,3 +44,11 @@
 2. Lighting
 3. Blinds
 4. Garage Door
+5. Irrigation
+
+# Business Plan
+1.
+2.
+3.
+4.
+5.
