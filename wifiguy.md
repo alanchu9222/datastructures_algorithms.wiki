@@ -35,3 +35,5 @@
 1. Buy sample products - thermostat, lighting, door and window sensors, blinds.
 2. Test my technical ability and product knowledge
 3. Build mockups: door, windows, frames.
+4. Track the costs - shipping charges. Inputs for business plan.
+5. Provide an App to control the home.
