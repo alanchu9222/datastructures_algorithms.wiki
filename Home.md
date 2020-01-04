@@ -1,8 +1,8 @@
 # The Big Why
-### My Source of Satisfaction
-1. Engaging people
-2. 
-3.
+### HOW AM I HELPING
+1. You can save money - go for the save money package
+2. You can automate your house - show the checklist of what problems they want solved - and solve it
+3. 
 
 ### My Offering
 1. ($250) Basic Security Package - cctv doorbell, remote monitoring. 
@@ -23,6 +23,7 @@
 6. The house is three modes - house empty. day mode. night mode.
 7. CCTV in the house to turn on when motion detected.
 8. Is the garden dry? Turn on the sprinkler
+9. Am I too tired to go an open all the curtains: unlock the door - (old age)
 
 # Top market needs
 1. Control their home’s lighting.
