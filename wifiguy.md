@@ -56,3 +56,27 @@
 1. Sales Goals - I will make 40k next year - be in profit in 6 to 8 months
 2. Business Expansion Goal - Turn over 500k/year with less than 20hrs a week: employ up to two workers
 3. Business Expansion Goal - Restaurant Point of Sale/Delivery/Payments. Factory Automation
+
+# Pricing
+1. Cost of Product
+2. Value of Time - $50 - $100/hr
+3. Loss Leaders - Low margins (smart bulbs)
+4. Competitor pricing
+
+# Branding
+1. Home-Wifi-Guy - who are the customers - what makes me unique - Eastern Suburbs (local business)
+2. Value Proposition - Lowest Rates - Fast Delivery - 20 years of industry experience (building devices since 2000)
+3. Logo - DIY Sketch
+4. Website - refer wifi guy
+
+# Aim for launch day
+1. Tools: Multimeter
+2. Handtools: Crimping, Cable stripper, cutter 
+3. Connectors: Bnc, RJ45, RJ6, Splitters, USB
+4. Screws
+5. Power tools: Drill
+6. Labeller
+7. Stock: Smart Hubs, Smart bulbs, Smart plugs, IP Cameras, Smart Thermostats, Smart Door/Window contacts, Motion Sensors
+8. Connect with heating/cooling specialist
+ 
+(Target retrofit market)
