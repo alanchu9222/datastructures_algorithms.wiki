@@ -34,6 +34,13 @@
 # Getting started
 1. Buy sample products - thermostat, lighting, door and window sensors, blinds.
 2. Test my technical ability and product knowledge
-3. Build mockups: door, windows, frames.
+3. Build mockups: door, windows, frames. - Mobile Sales Demo Kit
 4. Track the costs - shipping charges. Inputs for business plan.
 5. Provide an App to control the home.
+7. Create a test bed.
+
+# Fixed price packages
+1. Security : camera + sensors
+2. Lighting
+3. Blinds
+4. Garage Door
