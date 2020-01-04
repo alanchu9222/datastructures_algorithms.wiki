@@ -14,7 +14,7 @@
 # Shopping List
 1. [5 in 1 Security](https://www.gearbest.com/home-smart-improvements/pp_3007344665599536.html?wid=2000001)
 2. [Yeelight Smartbulb]()
-3.
+3. [Google Home mini]() 
 4.
 5.
 
@@ -31,7 +31,7 @@
 3. [Ho ho gadget](https://hohogadget.com.au/)
 4. [Best Automation Apps](https://www.thinklions.com/blog/best-home-automation-apps/#4_Nest_The_App_That_Protects_Your_Home_Completely)
 5. [Smartbulbs](https://justclickappliances.com/philips-hue-vs-xiaomi-yeelight-differences/)
-
+6. [Yeelight Google Home](https://www.youtube.com/watch?v=f29N7VF7amg&yt=429)
 # TOP TO DO NOW
 1. Build 3 mock ups
 2. Write 3 SOPs
