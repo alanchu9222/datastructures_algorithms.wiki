@@ -4,7 +4,7 @@
 1. Use Case 1: Sensor to App - Retrofit downlights - control based on sensor inputs (or switch)
 2. Use Case 2: Voice Control of - TV/Aircond/lights/Fan/Blinds
 3. Use Case 3: Mood Lighting
-4. Use Case 4: 360eye Camera
+4. Use Case 4: Doorbell/wificam
 5. Use Case 5: Lock - build a mock door
 
 * Create SOP
