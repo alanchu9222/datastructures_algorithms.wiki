@@ -14,6 +14,13 @@
 * There is a large population that is not knowledgeable about the technology - it is changing very fast (i fill the role as an educator/consultant and advisor) 
 * As a trusted advisor - i can continuously get more and more sales
 
+# Top market needs
+1. Control their home’s lighting.
+2. Adjust the internal temperature of their homes.
+3. Manage and control electronic appliances.
+4. Operate their entertainment systems.
+5. Implement and access security systems.
+
 # New Projects
 1. [Cikarang Controller](https://github.com/alanchu9222/datastructures_algorithms/wiki/cikarang)
 2. [Back Testing Platform](https://github.com/alanchu9222/datastructures_algorithms/wiki/backtesting)
