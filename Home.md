@@ -22,6 +22,7 @@
 5. Is there an intruder??? - Alarms trigger when doors and windows opened
 6. The house is three modes - house empty. day mode. night mode.
 7. CCTV in the house to turn on when motion detected.
+8. Is the garden dry? Turn on the sprinkler
 
 # Top market needs
 1. Control their home’s lighting.
