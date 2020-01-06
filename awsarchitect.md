@@ -1,0 +1,26 @@
+### My Presentations
+1. [Serverless Architecture](https://github.com/alanchu9222/datastructures_algorithms/wiki/serverless)
+2.
+3.
+
+### Overview of AWS Certifications
+1. Cloud Practitioner (14hrs)
+2. Developer Associate (5hrs)
+3. Solution Architect  (5hrs)
+
+### Cloud Practitioner (14hrs)
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+
+### Serverless Architecture Resources
+1. [What is serverless](https://hackernoon.com/what-is-serverless-architecture-what-are-its-pros-and-cons-cc4b804022e9)
+2.
+3.
+4.
