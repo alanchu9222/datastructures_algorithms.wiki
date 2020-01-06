@@ -73,5 +73,5 @@ That means, that no service may interact with other services.
 * Binary support: indicate here is files are to be sent in the response
 2. Method Request: Authorization, connect to a model to check schema
 3. Integration Request: Mock response: JSON object. Lambda function
-4. 
+4. Swagger file: File describes an API
 5. 
