@@ -23,4 +23,4 @@
 1. [What is serverless](https://hackernoon.com/what-is-serverless-architecture-what-are-its-pros-and-cons-cc4b804022e9)
 2. [Lambda vs Firebase](https://medium.com/@ste.grider/serverless-showdown-aws-lambda-vs-firebase-google-cloud-functions-cc7529bcfa7d)
 3. [Comparing Tech Stacks](https://www.youtube.com/watch?v=mKbvAWcmenk)
-4.
+4. [AWS vs MongoDB](http://techgenix.com/dynamodb-vs-mongodb/)
