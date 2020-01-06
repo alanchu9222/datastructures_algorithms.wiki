@@ -42,6 +42,17 @@
 5. Section 5: Monitoring and Observability
 
 # Course Content - Serverless (Maximillian)
+### API Gateways
+1. API key - a unique id passed in the URL when performing a REST based http request. 
+2. Custom Domain Names: Connect my own domain name to the url for API
+3. Client Certificates: 
+4. 
+5. 
+### AWS Security Model (IAM - Identity and Access Management)
+```
+By default, AWS doesn't give any permissions to any of your services. 
+That means, that no service may interact with other services.
+```
 1. 
 2. 
 3. 
