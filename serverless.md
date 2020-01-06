@@ -17,7 +17,7 @@
 # Microservices Design Patterns
 1. Types
 * Structure: Domain driven or Business Capability Driven
-* Communication Style: API Gateway? or Sync/Async
+* Communication Style: API Gateway? or Synchronous or Asynchronous
 2. Data: 
 * Distributed Data Management 
 * Queries/Messaging
