@@ -1,3 +1,38 @@
+# The Big Why
+### HOW AM I HELPING
+1. You can save money (lower energy bills) - go for the save money package
+2. You can automate your house (when you are at home)- show the checklist of what problems they want solved - and solve it
+3. You can check the condition of the house (when you are away) - on holiday/landlord/airbnb
+4. You can watch your child or your dog when you are not busy away from them.
+
+### My Offering
+1. ($250) Basic Security Package - cctv doorbell, remote monitoring. 
+2. ($500) Advanced Security Package - cctv doorbell, automated lock (I can do it for half the price of a locksmith).
+3. ($250) Home Automation Package - security sensors, remote control, appliance control, temperature control, mood lighting.
+4. ($200) Save money package - basic lighting, voice control - google home mini
+* Smart smoke detectors.
+* Earn $100 an hour means make $2000/week with 20 hours a week. or $80k/year full time work.
+* There is a large population that is not knowledgeable about the technology - it is changing very fast (i fill the role as an educator/consultant and advisor) 
+* As a trusted advisor - i can continuously get more and more sales
+
+### Forgetful people
+1. Did I lock the door??? - install electronic lock
+2. Did I turn off the stove???
+3. Did I close the window??? - script to indicate house is secure
+4. Is there an intruder??? - Alarms trigger when camera/motion sensor detects an intruder
+5. Is there an intruder??? - Alarms trigger when doors and windows opened
+6. The house is three modes - house empty. day mode. night mode.
+7. CCTV in the house to turn on when motion detected.
+8. Is the garden dry? Turn on the sprinkler
+9. Am I too tired to go an open all the curtains: unlock the door - (old age)
+10. Am I too lazy to turn on/off the lights.
+
+# Top market needs
+1. Control their home’s lighting.
+2. Adjust the internal temperature of their homes.
+3. Manage and control electronic appliances.
+4. Operate their entertainment systems.
+5. Implement and access security systems.
 
 # MOCKUP - materials - visualize the demo
 * What problems do people have??? What am I solving??? What is the value of these solutions - want max value to client and maximum return to installer.
