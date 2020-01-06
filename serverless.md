@@ -1,3 +1,10 @@
+# AWS Terminology
+### Gateway API
+1. Endpoint - url address and service
+2. Resource - E.g. /first-api-test
+3. Method - E.g. GET method
+4.
+
 # Serverless vs Traditional
 ### Pros
 1. Cloud vendors manage the servers - reliable and low cost
@@ -53,8 +60,18 @@
 By default, AWS doesn't give any permissions to any of your services. 
 That means, that no service may interact with other services.
 ```
-1. 
-2. 
-3. 
+### API Gateway features
+1. API GATEWAY:
+* Endpoint: Resource (Url) + Method
+* Method: GET/PUT/POST/DELETE
+* Request:
+* Response:
+* Action=Deploy API
+* Stage: dev, production, version1, version2
+* Authorizers: Refer to Cognito
+* Models: check if the incoming model matches a schema
+* Binary support: indicate here is files are to be sent in the response
+2. Method Request: Authorization, connect to a model to check schema
+3. Integration Request: Mock response: JSON object. Lambda function
 4. 
 5. 
