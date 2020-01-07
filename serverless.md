@@ -1,9 +1,30 @@
+
+
+
+
+
+
+
+
 # AWS Terminology
+
+### What is CORS
+1. Cross Origin Resource Sharing - not allowed to access resources from another server
+2. Example: The SPA is served from a server. The API is served from another server - this is a violation of CORS policy.
+3. To enable CORS, this option is indicated in the headers in the http request
+4. Preflight request - A http request sent before a proper request to check if the METHOD is actually available or allowed
+5. Preflight request is handled by an OPTIONS ENDPOINT (like PUT, GET, POST, DELETE)
+
+### What is an ENDPOINT
+1. A URL plus METHOD
+
 ### Gateway API
 1. Endpoint - url address and service
 2. Resource - E.g. /first-api-test
 3. Method - E.g. GET method
-4.
+4. Proxy Resources - A catch all resource - this will catch all requests to sub-resources - incoming method requests - to be passed on to the lambda function
+5. API Gateway CORS - 
+
 
 # Serverless vs Traditional
 ### Pros
