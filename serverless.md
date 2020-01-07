@@ -36,7 +36,7 @@ exports.fn = (event, context, callback) => {
 }
 ```
 5. To log the events using console.log(): Use the cloudwatch service. Look for the "Logs" feature. The lambda events will be found in the Logs of the Cloudwatch
-6. The logs contain everything (e.g. metadata, etc) When the option "use Proxy Integration" is selected. Very difficult to extract the body from the JSON object.
+6. The logs contain everything (e.g. metadata, etc) When the option "Use Lambda Proxy Integration" is selected. Very difficult to extract the body from the JSON object.
 7. Not selecting the option makes it easier to access the boday from the JSON object.
 ### SOP
 1. Create a resource: Give it a name. Set it to enable CORS. Do not set it as a Proxy Resource.
