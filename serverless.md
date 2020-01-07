@@ -29,8 +29,15 @@
 1. Use Lambda Proxy Integration: Pass header information as a JSON Object (Process the Logic about the API in the lambda function)
 2. There is an alternative method: To handle the Logic about the API in the API Gateway (Refer to Maximilian)
 3. Event Sources: E.g A file upload, Scheduled Event (Cloud Watch), HTTP request (API Gateway)
-4.
-
+4. To enable CORS, mark the checkbox Lambda Proxy Integration. And add a header field for the response.
+```
+exports.fn = (event, context, callback) => {
+   callback(null, {headers:{'Control-Access-Allow-Origin':'*'}});
+}
+```
+5. To log the events using console.log(): Use the cloudwatch service. Look for the "Logs" feature. The lambda events will be found in the Logs of the Cloudwatch
+6. The logs contain everything (e.g. metadata, etc) When the option "use Proxy Integration" is selected. Very difficult to extract the body from the JSON object.
+7. Not selecting the option makes it easier to access the boday from the JSON object.
 ### SOP
 1. Create a resource: Give it a name. Set it to enable CORS. Do not set it as a Proxy Resource.
 2. Resource Actions: Create OPTIONS, GET, POST, PUT DELETE
@@ -51,12 +58,7 @@
 * Example: callback( null, {'yo mama so fat'}) where null is an error object.  
 * File structure: the cy-store-data folder contains: index.js file that contain the handler function
 * Lambda function is configured by the "exports" object where exports contains the handler function
-* To enable CORS, mark the checkbox Lambda Proxy Integration. And add a header field for the response.
-```
-exports.fn = (event, context, callback) => {
-   callback(null, {headers:{'Control-Access-Allow-Origin':'*'}});
-}
-```
+
 
 ### Notes on Lambda functions
 1. The Handler field on the lambda function
