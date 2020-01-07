@@ -13,13 +13,50 @@
 
 # AWS Terminology
 
+### AWS Region
+1. To check the region where the API Gateway lives, go to the top right hand side corner
+2. Lambda Region: When specifying the lambda function, specify the region (the same as where the API gateway lives)
+3.
+
 ### Gateway API
 1. Endpoint - url address and service
 2. Resource - E.g. /first-api-test
 3. Method - E.g. GET method
 4. Proxy Resources - A catch all resource - this will catch all requests to sub-resources - incoming method requests - to be passed on to the lambda function
-5. API Gateway CORS - 
+5. API Gateway CORS 
 
+### Lambda Function
+1. Use Lambda Proxy Integration: Pass header information as a JSON Object (Process the Logic about the API in the lambda function)
+2. There is an alternative method: To handle the Logic about the API in the API Gateway (Refer to Maximilian)
+3. Event Sources: E.g A file upload, Scheduled Event (Cloud Watch), HTTP request (API Gateway)
+4.
+
+### SOP
+1. Create a resource: Give it a name. Set it to enable CORS. Do not set it as a Proxy Resource.
+2. Resource Actions: Create OPTIONS, GET, POST, PUT DELETE
+3. Select Integration Type: Lambda Service
+4. Define the lambda code: Node JS/Python: Perform Calculation, Access Database 
+5. Example of events that trigger lambda functions:
+* GET /book
+* POST /book
+* DELETE /book/:id
+6. Creating a POST function
+* Setup: Lambda Function. Do not use Proxy Integration. Select Lambda Region.
+* Select Blue Print: Blank
+* Create function: Author from scratch
+* Function name: cy-store-data, Runtime: NodeJS, ROle: Create a new role with basic lambda permissions
+* exports.handler = a callback function that returns a reponse object
+* response object = { statusCode: 200, body:'yo mama so fat'}
+* Callback parameter - third parameter on the handler (event, context, callback)
+* Example: callback( null, {'yo mama so fat'}) where null is an error object.  
+* File structure: the cy-store-data folder contains: index.js file that contain the handler function
+* Lambda function is configured by the "exports" object where exports contains the handler function.
+### Notes on Lambda functions
+1. The Handler field on the lambda function
+* <filename>.<function name>
+2. Execution Role (Important parameter - when connecting to Dynamo) 
+3. Basic settings: Default timeout = 3 seconds
+4. Settings to ignore for now: Network, Debugging, Concurrency, Environment Variables, Tags, 
 
 # Serverless vs Traditional
 ### Pros
