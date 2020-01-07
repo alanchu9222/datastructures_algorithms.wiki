@@ -50,7 +50,13 @@
 * Callback parameter - third parameter on the handler (event, context, callback)
 * Example: callback( null, {'yo mama so fat'}) where null is an error object.  
 * File structure: the cy-store-data folder contains: index.js file that contain the handler function
-* Lambda function is configured by the "exports" object where exports contains the handler function.
+* Lambda function is configured by the "exports" object where exports contains the handler function
+```
+exports.fn = (event, context, callback) => {
+   callback(null, {headers:{'Control-Access-Allow-Origin':'*'}});
+}
+```
+
 ### Notes on Lambda functions
 1. The Handler field on the lambda function
 * <filename>.<function name>
