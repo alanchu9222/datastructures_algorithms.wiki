@@ -6,6 +6,7 @@
 3. To enable CORS, this option is indicated in the headers in the http request
 4. Preflight request - A http request sent before a proper request to check if the METHOD is actually available or allowed
 5. Preflight request is handled by an OPTIONS ENDPOINT (like PUT, GET, POST, DELETE)
+6. The OPTIONS request message HEADER contains: Access-Control-Allow for Header, Method, Origin.
 
 ### What is an ENDPOINT
 1. A URL plus METHOD
