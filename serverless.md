@@ -1,12 +1,4 @@
-
-
-
-
-
-
-
-
-# AWS Terminology
+# General Concepts for Single Page Apps
 
 ### What is CORS
 1. Cross Origin Resource Sharing - not allowed to access resources from another server
@@ -17,6 +9,8 @@
 
 ### What is an ENDPOINT
 1. A URL plus METHOD
+
+# AWS Terminology
 
 ### Gateway API
 1. Endpoint - url address and service
