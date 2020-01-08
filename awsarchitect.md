@@ -3,6 +3,9 @@
 2.
 3.
 
+### Firebase vs AWS Amplify
+1. [Firebase vs AWS Amplify](https://www.youtube.com/watch?v=ucmbO2lWC2A)
+
 ### Overview of AWS Certifications
 1. Cloud Practitioner (14hrs)
 2. Developer Associate (5hrs)
