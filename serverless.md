@@ -23,7 +23,7 @@ Cons SQL
 
 * Tip from Maximillian: to port a SQL to noSQL can be a painful experience
 * [Migrate SQL to noSQL Database](https://rstudio-pubs-static.s3.amazonaws.com/171661_4ddfcc8e037a453aa3fb2cb56cc99f04.html#conclusion)
-
+* [Migration slides and examples - mongodb](https://www.slideshare.net/matkeep/migrating-from-relational-databases-to-mongodb)
 ### Why is NoSQL useful for SPAs? Video #54
 1. Fully managed. Do not need to spin up the server. No need to work out the scaling up and down.
 2. Dynamo DB - performs automatic scaling
