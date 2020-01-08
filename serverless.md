@@ -1,5 +1,41 @@
 # General Concepts for Single Page Apps
 
+### Why is NoSQL vs SQL? Video #57
+Pros NoSql
+1. No Schema - maximum flexibility
+2. Easy scaleability (no servers to be managed)
+3.
+
+Cons NoSQl
+1. No integrity checks
+2.
+3.
+
+Pros SQL
+1. No Data Repitition
+2. Has Integrity Check
+3.
+
+Cons SQL
+1. Not flexible
+2. Need to manage scaleability (clustering is super complex)
+3. There is no fully managed scaleable database service provided by AWS
+
+* Tip from Maximillian: to port a SQL to noSQL can be a painful experience
+* [Migrate SQL to noSQL Database](https://rstudio-pubs-static.s3.amazonaws.com/171661_4ddfcc8e037a453aa3fb2cb56cc99f04.html#conclusion)
+
+### Why is NoSQL useful for SPAs? Video #54
+1. Fully managed. Do not need to spin up the server. No need to work out the scaling up and down.
+2. Dynamo DB - performs automatic scaling
+3. There is no schema. The PersonID must exist.
+
+### How to organise and setup DynamoDB
+1. Partition Key (Record Key)
+2. Attribute (Field for the record)
+3. Primary Key = Partition Key + Sort Key (An Attribute)
+4. Global Secondary Index - designated attribute to be managed by DynamoDB
+5. Local Secondary Index - Partition Key + any given attribute
+
 ### What is CORS
 1. Cross Origin Resource Sharing - not allowed to access resources from another server
 2. Example: The SPA is served from a server. The API is served from another server - this is a violation of CORS policy.
@@ -28,7 +64,49 @@
 * Content-Type: application/json
 * Use a template to extract elements of an object in the Event: to be used in the lambda
  
+### Body mapping Syntax
+* Body Mapping in Request
+* Example:
+```
+"age" : $input.json('$.personData.age')
+```
+* $input refers to request data 
+* $. refers to the request body
+* Example:
+```
+{
+    "personName": "$input.json('$.person.name')",
+    "orderId": "$input.json('$.order.id')"
+}
+```
+* Body Mapping in Response Integration (processing data from the lambda)
+* To enable the body mapping: Set Content Type to application/json
+* Example
+```
+{
+"your-age":$input.json('$')
+}
+```
+### Validate incoming requests with a model
+1. METHOD REQUEST: Request Body: Content type: application/json: Model name: CompareData
+2. METHOD REQUEST: Settings: Validator: Request Validator: Validate Body
+3. Model schema example (refer video #44):
+```
 
+```
+
+### The CompareData Template
+```
+#set($inputRoot =  $input.path('$'))
+{
+"age": $inputRoot.age
+}
+```
+
+### How to test
+1. Press the test button
+2. Setup a request body (this is a json object)
+3. Press the test button
 
 ### Lambda Function
 1. Use Lambda Proxy Integration: Pass header information as a JSON Object (Process the Logic about the API in the lambda function)
