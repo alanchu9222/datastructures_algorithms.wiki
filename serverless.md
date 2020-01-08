@@ -23,7 +23,12 @@
 2. Resource - E.g. /first-api-test
 3. Method - E.g. GET method
 4. Proxy Resources - A catch all resource - this will catch all requests to sub-resources - incoming method requests - to be passed on to the lambda function
-5. API Gateway CORS 
+5. API Gateway How to : Video 39 @2:58 
+6. Body Mapping Template: Request Body Passthrough (When there are no templates defined)
+* Content-Type: application/json
+* Use a template to extract elements of an object in the Event: to be used in the lambda
+ 
+
 
 ### Lambda Function
 1. Use Lambda Proxy Integration: Pass header information as a JSON Object (Process the Logic about the API in the lambda function)
