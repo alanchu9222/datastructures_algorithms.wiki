@@ -1,3 +1,6 @@
+### Note: If you get stuck
+* If you get stuck its a lot easier to start again from the beginning
+
 ### Getting started
 1. npm i -g @aws-amplify/cli@0.1.38
 2. Configure AWS Amplify on AWS Account
