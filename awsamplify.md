@@ -43,6 +43,7 @@ type Todo @model {
 2. Remove everything except : App.js, index.js and serviceWorker.js
 3. Go to cdnjs: get tachyons.css
 4. At command prompt: amplify init
+* NOte: select all defaults
 5. At command prompt: amplify add API
 6. Select GraphQL API
 7. API name: amplifynotetaker
