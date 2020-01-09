@@ -3,6 +3,7 @@
 2. [Back Testing Platform](https://github.com/alanchu9222/datastructures_algorithms/wiki/backtesting)
 3. [Home Wifi Guy](https://github.com/alanchu9222/datastructures_algorithms/wiki/wifiguy) Engage the senses/new experience: (1) Lights - camera (2) Save money (3) Feel Secure (4) Voice control 
 4. [AWS Architect](https://github.com/alanchu9222/datastructures_algorithms/wiki/awsarchitect)
+5. [AWS Amplify](https://github.com/alanchu9222/datastructures_algorithms/wiki/awsamplify)
 
 # Focus on the Goal
 * My goal is Full Stack Engineer
