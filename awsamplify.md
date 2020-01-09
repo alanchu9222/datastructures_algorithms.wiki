@@ -1,0 +1,76 @@
+### Getting started
+1. npm i -g @aws-amplify/cli@0.1.38
+2. Configure AWS Amplify on AWS Account
+3. amplify configure
+4. My username: 
+```
+user name: amplify-uBR6w
+```
+5. Access Key is only shown once.
+
+### Authorization Type: API key
+* Pros
+1. Simple 
+* Cons
+1. No concept of identity
+2. Not suitable for production systems
+
+### Authorization Type: Amazon Cognito Pool
+* Pros
+1. Maintains user identity
+2. Allows role based authorization
+3.
+* Cons
+1.
+2.
+3.
+### GraphQL Types
+```
+type Todo @model {
+  id: ID!
+  name: String!
+  description: String
+}
+```
+1. Type (of object) : e.g Note (name of an object - type of object)
+2. Field: Each property is a Field
+3. Type (of field) : E.g. ID, String
+4. To indicate that a field is required (!) is placed after the type
+5. type Query {  } is used to request data 
+
+### Build Note Taking App
+1. npm init react-app amplify-notetaker
+2. Remove everything except : App.js, index.js and serviceWorker.js
+3. Go to cdnjs: get tachyons.css
+4. At command prompt: amplify init
+5. At command prompt: amplify add API
+6. Select GraphQL API
+7. API name: amplifynotetaker
+8. Authorization type: Amazon Cognito 
+9. Use default configuration: Two factor authentication (via email or phone number) ---- immense saving in terms of setup effort
+10. Do you have an annotated GrapgQL schema: no
+11. DO you want a guided schema creation: yes - single objectwith fields
+12. Edit the schema template
+```
+type Todo @model {
+  id: ID!
+  name: String!
+  description: String
+}
+```
+* Updated schema
+```
+type Todo @model {
+  id: ID!
+  note: String
+}
+```
+
+
+
+# Services via amplify
+## Cognito
+## Dynamo
+## Lambda
+##
+##
