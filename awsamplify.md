@@ -64,14 +64,12 @@ type Todo @model {
 ```
 * Updated schema
 ```
-* Updated schema
-```
 type Note @model {
   id: ID!
   note: String!
 }
 ``````
-
+13. amplify push
 
 
 # Services via amplify
