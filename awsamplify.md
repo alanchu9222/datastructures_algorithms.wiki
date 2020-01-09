@@ -61,11 +61,13 @@ type Todo @model {
 ```
 * Updated schema
 ```
-type Todo @model {
-  id: ID!
-  note: String
-}
+* Updated schema
 ```
+type Note @model {
+  id: ID!
+  note: String!
+}
+``````
 
 
 
