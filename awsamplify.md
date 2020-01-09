@@ -70,7 +70,15 @@ type Note @model {
 }
 ``````
 13. amplify push
+```
+C:\work\react-bootcamp\amplify-notetaker>amplify push
+| Category | Resource name    | Operation | Provider plugin   |
+| -------- | ---------------- | --------- | ----------------- |
+| Auth     | cognito5b67696e  | Create    | awscloudformation |
+| Api      | amplifynotetaker | Create    | awscloudformation |
 
+```
+14.
 
 # Services via amplify
 ## Cognito
