@@ -86,3 +86,10 @@ C:\work\react-bootcamp\amplify-notetaker>amplify push
 ## Lambda
 ##
 ##
+
+# Problem Encountered
+1. amplify push is broken for aws-amplify/cli@0.1.38
+```
+CREATE_FAILED UserPoolClientLambda                                             AWS::Lambda::Function      Thu Jan 09 2020 16:35:30 GMT+1100 (Australian Eastern Daylight Time) The runtime parameter of nodejs6.10 is no longer supported for creating or updating AWS Lambda functions. We recommend you use the new runtime (nodejs12.x) while creating or updating functions. (Service: AWSLambdaInternal; Status Code: 400; Error Code: InvalidParameterValueException; Request ID: 3034fa0a-7776-41f3-8472-26db84f830d8)
+```
+2. Solution: use later version of aws-amplify/cli
