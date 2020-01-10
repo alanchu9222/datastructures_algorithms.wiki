@@ -164,6 +164,11 @@ Do you want to generate code for your newly created GraphQL API (Y/n)
 √ All resources are updated in the cloud
 ```
 * Creates Frontend API and Backend Code
+10. amplify console
+* View user authentication database
+* Services = cognito
+* Select Manage User Pools
+
 ### Configure Note Taking App to work with Amplify
 1. Inspect the GraphQLCode Generated
 * src/graphql/queries.js (CRUD code for API)
@@ -187,7 +192,9 @@ function App() {
 }
 export default withAuthenticator(App);
 ```
-5.
+5. amplify console 
+* View the user authentication database
+* 
 6.
 7.
 8.
