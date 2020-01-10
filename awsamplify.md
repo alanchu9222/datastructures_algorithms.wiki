@@ -165,10 +165,28 @@ Do you want to generate code for your newly created GraphQL API (Y/n)
 ```
 * Creates Frontend API and Backend Code
 ### Configure Note Taking App to work with Amplify
-1.
-2.
-3.
-4.
+1. Inspect the GraphQLCode Generated
+* src/graphql/queries.js (CRUD code for API)
+* src/aws-exports.js (services used and configuration settings)
+2. Install amplify package
+```
+npm i aws-amplify aws-amplify-react
+```
+3. Update Index.js
+```
+import Amplify from "aws-amplify";
+import aws_exports from "./aws-exports";
+Amplify.configure(aws_exports);
+```
+4. Update App.js - perform authentication
+```
+import React from "react";
+import { withAuthenticator } from "aws-amplify-react";
+function App() {
+  return <div className="App">App</div>;
+}
+export default withAuthenticator(App);
+```
 5.
 6.
 7.
