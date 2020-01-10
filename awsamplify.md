@@ -164,44 +164,15 @@ Do you want to generate code for your newly created GraphQL API (Y/n)
 √ All resources are updated in the cloud
 ```
 * Creates Frontend API and Backend Code
-### Build Note Taking App
-1. npm init react-app amplify-notetaker
-2. Remove everything except : App.js, index.js and serviceWorker.js
-3. Go to cdnjs: get tachyons.css
-4. At command prompt: amplify init
-* NOte: select all defaults
-5. At command prompt: amplify add API
-6. Select GraphQL API
-7. API name: amplifynotetaker
-8. Authorization type: Amazon Cognito 
-9. Use default configuration: Two factor authentication (via email or phone number) ---- immense saving in terms of setup effort
-10. Do you have an annotated GrapgQL schema: no
-11. DO you want a guided schema creation: yes - single objectwith fields
-12. Edit the schema template
-```
-type Todo @model {
-  id: ID!
-  name: String!
-  description: String
-}
-```
-* Updated schema
-```
-type Note @model {
-  id: ID!
-  note: String!
-}
-``````
-13. amplify push
-```
-C:\work\react-bootcamp\amplify-notetaker>amplify push
-| Category | Resource name    | Operation | Provider plugin   |
-| -------- | ---------------- | --------- | ----------------- |
-| Auth     | cognito5b67696e  | Create    | awscloudformation |
-| Api      | amplifynotetaker | Create    | awscloudformation |
-
-```
-14.
+### Configure Note Taking App to work with Amplify
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
 
 # Services via amplify
 ## Cognito
