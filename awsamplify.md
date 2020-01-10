@@ -163,7 +163,7 @@ Do you want to generate code for your newly created GraphQL API (Y/n)
 √ Generated GraphQL operations successfully and saved at src\graphql
 √ All resources are updated in the cloud
 ```
-
+* Creates Frontend API and Backend Code
 ### Build Note Taking App
 1. npm init react-app amplify-notetaker
 2. Remove everything except : App.js, index.js and serviceWorker.js
