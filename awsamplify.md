@@ -1,6 +1,61 @@
 ### Note: If you get stuck
 * If you get stuck its a lot easier to start again from the beginning
 
+### Other tutorials on using AWS Amplify
+1. [](https://code.tutsplus.com/tutorials/how-to-build-serverless-web-applications-with-react-aws-amplify--cms-31732)
+2. [](https://pusher.com/tutorials/serverless-react-native-aws-amplify)
+
+### Existing services I am subscribed to 
+1. Stripe
+2. Amazon - 8 chars basic
+
+### Quick start reference
+1. Install node (go to node website)
+* Check
+```
+node -v (10.16.0)
+npm -v (6.9.0)
+```
+2. Install vscode (go to node website)
+* Extensions: GraphQL for VSCode
+3. npm i -g @aws-amplify/cli
+```
+@aws-amplify/cli@4.12.0
+```
+4. amplify configure
+* Sign in to your user account
+* When the aws console appears - ignore it - go back to the command prompt
+* Pick the region - APAC2
+* Get User Name: (amplify-E3XTI)
+* AWS Access Type - Programmatic Access
+* Next Permissions - Admisnistrator Access = Full Access
+```
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Effect": "Allow",
+            "Action": "*",
+            "Resource": "*"
+        }
+    ]
+}
+```
+* Next Tags - Skip this - Next Review
+* Review the settings
+```
+User name: amplify-E3XTI
+AWS access type : Programmatic access - with an access key
+Permissions boundary : Permissions boundary is not set
+Managed Policy: Administrator Access
+```
+* Create User: Access ID = AKIARU4HNRUWQUO3Z7XR, Secret Access Key = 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
+5.
+6.
+7.
+8.
+9.
+
 ### Getting started
 1. npm i -g @aws-amplify/cli@0.1.38
 2. Configure AWS Amplify on AWS Account
