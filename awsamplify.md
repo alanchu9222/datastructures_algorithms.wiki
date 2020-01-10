@@ -1,3 +1,7 @@
+### Selling points for Amazon solution
+1. Role based authentication for access to APIs (cognito user pools)
+2. Default authentication = multifactor authentication
+
 ### Note: If you get stuck
 * If you get stuck its a lot easier to start again from the beginning
 
@@ -9,52 +13,6 @@
 1. Stripe
 2. Amazon - 8 chars basic
 
-### Quick start reference
-1. Install node (go to node website)
-* Check
-```
-node -v (10.16.0)
-npm -v (6.9.0)
-```
-2. Install vscode (go to node website)
-* Extensions: GraphQL for VSCode
-3. npm i -g @aws-amplify/cli
-```
-@aws-amplify/cli@4.12.0
-```
-4. amplify configure
-* Sign in to your user account
-* When the aws console appears - ignore it - go back to the command prompt
-* Pick the region - APAC2
-* Get User Name: (amplify-E3XTI)
-* AWS Access Type - Programmatic Access
-* Next Permissions - Admisnistrator Access = Full Access
-```
-{
-    "Version": "2012-10-17",
-    "Statement": [
-        {
-            "Effect": "Allow",
-            "Action": "*",
-            "Resource": "*"
-        }
-    ]
-}
-```
-* Next Tags - Skip this - Next Review
-* Review the settings
-```
-User name: amplify-E3XTI
-AWS access type : Programmatic access - with an access key
-Permissions boundary : Permissions boundary is not set
-Managed Policy: Administrator Access
-```
-* Create User: Access ID = AKIARU4HNRUWQUO3Z7XR, Secret Access Key = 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
-5.
-6.
-7.
-8.
-9.
 
 ### Getting started
 1. npm i -g @aws-amplify/cli@0.1.38
@@ -95,6 +53,116 @@ type Todo @model {
 3. Type (of field) : E.g. ID, String
 4. To indicate that a field is required (!) is placed after the type
 5. type Query {  } is used to request data 
+### Quick start reference
+1. Install node (go to node website)
+* Check
+```
+node -v (10.16.0)
+npm -v (6.9.0)
+```
+2. Install vscode (go to node website)
+* Extensions: GraphQL for VSCode
+3. npm i -g @aws-amplify/cli
+```
+@aws-amplify/cli@4.12.0
+```
+4. amplify configure 
+* STEP1 - USER CREATION @ the web browser 
+* Sign in to your user account
+* When the aws console appears - ignore it - go back to the command prompt
+* STEP1 - USER CREATION @ command prompt
+* Pick the region - APAC2
+* Get User Name: (amplify-E3XTI)
+* STEP1 - USER CREATION @ the web browser
+* AWS Access Type - Programmatic Access
+* Next Permissions - Administrator Access = Full Access
+```
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Effect": "Allow",
+            "Action": "*",
+            "Resource": "*"
+        }
+    ]
+}
+```
+* Next Tags - Skip this - Next Review
+* Review the settings
+```
+User name: amplify-E3XTI
+AWS access type : Programmatic access - with an access key
+Permissions boundary : Permissions boundary is not set
+Managed Policy: Administrator Access
+```
+* Create User: 
+```
+Access ID = AKIARU4HNRUWQUO3Z7XR
+Secret Access Key = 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
+```
+5. Amplify Configure - STEP 2 @command prompt
+* Enter ACCESS KEY
+* Secret Access Key
+* Profile name = default (THIS IS THE NAME OF MY AWS PROFILE)
+```
+Successfully setup the new user
+```
+6. Create-React-App
+7. amplify init 
+* name: amplify-notetaker
+* environment name = test
+* editor = VSCode
+* Type of app = Javascript
+* Javascript Framework = React
+* Directory Path, Distribution Directory Path, Build and Start Commands = Use Defaults
+* Default provider = awscloudformation
+* Use AWS Profile? Y
+* Select AWS Profile (default = NAME OF THE AWS PROFILE DEFINED) 
+* Result
+```
+Initializing project in the cloud
+```
+8. amplify add API
+* Service = GraphQL
+* name = amplifynotetaker
+* Authorization type = Cognito User Pool (role based authentication)
+* Do you want to use the default authentication and security configuration? YES - Two factor authentication is default
+* Note: this is good for most cases - to set up manually a similar strength of authentication requires too much effort
+* DO you have annotated graphQL Schema = NO
+* DO you want guided Schema Creation = YES
+* ----- Schema Type = Single object with Fields
+```
+type Note @model {
+  id: ID!
+  note: String!
+}
+```
+* Result
+```
+GraphQL schema compiled successfully.
+```
+9. amplify push
+```
+Current Environment: test
+
+| Category | Resource name            | Operation | Provider plugin   |
+| -------- | ------------------------ | --------- | ----------------- |
+| Auth     | amplifynotetakerff750ee1 | Create    | awscloudformation |
+| Api      | amplifynotetaker         | Create    | awscloudformation |
+? Are you sure you want to continue? (Y/n) 
+```
+* YES
+```
+Do you want to generate code for your newly created GraphQL API (Y/n)
+```
+* YES
+* Javascript and default folder for the GraphQL
+* Result
+```
+√ Generated GraphQL operations successfully and saved at src\graphql
+√ All resources are updated in the cloud
+```
 
 ### Build Note Taking App
 1. npm init react-app amplify-notetaker
