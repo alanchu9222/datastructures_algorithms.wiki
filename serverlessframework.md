@@ -13,12 +13,12 @@ Rale-name = e.g. Hello world python
 Policy template = not required 
 ```
 6. Review and create the function
-7. Test the lambda function
+7. Configure Test Inputs and execute Test for the lambda function
 ```
 Actions: Configure test events
 Specify a JSON object that is an input to the lambda function
 ```
-
+* Observe the output on the bottom panel when the test is executed
 ## API Gateway
 ## Kinesis
 ## DynamoDB
