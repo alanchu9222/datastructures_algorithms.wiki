@@ -1,5 +1,16 @@
 # Serverless Framework 
 1. To help create, deploy, manage, debug lambda functions.
+2. Integrates with CI/CD tools
+3. Cloudformation support
+
+## Installation of Serverless
+1. Install node, and AWS CLI
+2. Install serverless framework
+3. Setup AWS for serverless admin
+4. Download credentials to the machine
+5. Setup Serverless to use these credentials
+
+
 
 # AWS Services (Standard Operating Procedure)
 ## AWS Lambda
