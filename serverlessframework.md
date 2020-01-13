@@ -37,7 +37,15 @@ Specify a JSON object that is an input to the lambda function
 Actions: Delete Function
 ```
 ## IAM (Identity Access Management)
-1. Create User Role
+1. Select service: IAM
+2. Click on users (Create a user)
+3. Add user: serverless-admin
+4. Access type: programmatic access - with access key
+5. Permissions: Attach an existing policy: Administrator Access
+6. Download CSV: Access key id and secret access key
+7. 
+8.
+
 ## API Gateway
 ## Kinesis
 ## DynamoDB
