@@ -36,6 +36,8 @@ Specify a JSON object that is an input to the lambda function
 ```
 Actions: Delete Function
 ```
+## IAM (Identity Access Management)
+1. Create User Role
 ## API Gateway
 ## Kinesis
 ## DynamoDB
