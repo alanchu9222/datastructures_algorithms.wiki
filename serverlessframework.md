@@ -66,7 +66,10 @@ provider:
    region: us-east-1
    
 ```
-10. Deployment
+10. Deployment in the folder: hello-world-python
+```
+sis deploy -v
+```
 
 
 ## IAM (Identity Access Management)
