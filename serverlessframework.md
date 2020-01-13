@@ -19,6 +19,10 @@ Actions: Configure test events
 Specify a JSON object that is an input to the lambda function
 ```
 * Observe the output on the bottom panel when the test is executed
+8. Delete function
+```
+Actions: Delete Function
+```
 ## API Gateway
 ## Kinesis
 ## DynamoDB
