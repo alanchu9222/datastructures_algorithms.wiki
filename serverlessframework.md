@@ -97,6 +97,17 @@ sls invoke -f hello -l
 ## IOT
 ## Cloudwatch Events
 ## Cloudwatch Logs
+1. At AWS Lambda panel
+2. Select Monitoring Panel: select view logs in cloud watch
+3. Cloudwatch panel is loaded: a list of log streams (one for each version of the lambda function)
+4. To show the logs from command line
+```
+sls logs -f hello -t
+```
+5.
+6.
+7.
+
 ## SNS
 ## Cognito
 
