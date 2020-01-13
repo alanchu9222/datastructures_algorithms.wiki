@@ -4,9 +4,19 @@
 3. Cloudformation support
 
 ## Installation of Serverless
-1. Install node, and AWS CLI
+1. Install node, and AWS CLI (goto node website for latest. Node)
+```
+open -na "Google Chrome"
+```
 2. Install serverless framework
-3. Setup AWS for serverless admin
+```
+sudo chown -R $(whoami) $(npm config get prefix)/{lib/node_modules,bin,share}
+npm i -g serverless
+```
+3. Setup AWS for serverless admin (Get Access Key and Secret Access Key)
+```
+serverless config credentials --provider aws --key XXX --secret YYY --profile serverless-admin
+```
 4. Download credentials to the machine
 5. Setup Serverless to use these credentials
 
@@ -43,8 +53,6 @@ Actions: Delete Function
 4. Access type: programmatic access - with access key
 5. Permissions: Attach an existing policy: Administrator Access
 6. Download CSV: Access key id and secret access key
-7. 
-8.
 
 ## API Gateway
 ## Kinesis
