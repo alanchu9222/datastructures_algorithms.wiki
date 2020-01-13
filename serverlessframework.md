@@ -8,6 +8,6 @@
 ## Cloudwatch Events
 ## Cloudwatch Logs
 ## SNS
-## 
+## Cognito
 
 
