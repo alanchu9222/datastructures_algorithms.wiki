@@ -1,4 +1,6 @@
 # Serverless Framework 
+1. To help create, deploy, manage, debug lambda functions.
+
 # AWS Services (Standard Operating Procedure)
 ## AWS Lambda
 1. Select Service: AWS Lambda
