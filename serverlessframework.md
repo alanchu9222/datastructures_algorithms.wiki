@@ -5,3 +5,6 @@
 ## DynamoDB
 ## S3
 ## IOT
+## Cloudwatch Events
+## Cloudwatch Logs
+
