@@ -46,6 +46,29 @@ Specify a JSON object that is an input to the lambda function
 ```
 Actions: Delete Function
 ```
+9. Using serverless
+```
+sls create --template aws-python --path hello-world-python
+```
+* The folder hello-world-python is created containing the following files: handler.py serverless.yml
+* Handler
+```
+def hello(event, context):
+   return "hello-world"
+```
+* Serverless.yml
+```
+service: hello-world-python
+provider:
+   name: aws
+   runtime: python2.7
+   profile: serverless-admin
+   region: us-east-1
+   
+```
+10. Deployment
+
+
 ## IAM (Identity Access Management)
 1. Select service: IAM
 2. Click on users (Create a user)
