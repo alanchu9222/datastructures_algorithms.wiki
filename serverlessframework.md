@@ -2,5 +2,5 @@
 ## AWS Lambda
 ## API Gateway
 ## Kinesis
-## DynamoDb
+## DynamoDB
 ##
