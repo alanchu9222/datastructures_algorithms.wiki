@@ -67,16 +67,20 @@ provider:
    
 ```
 10. Deployment in the folder: hello-world-python
+* Deploy entire stack
 ```
-sis deploy -v
+sls deploy -v
 ```
 11. Verify the deployment
 * AWS console: service = lambda
 * Observe the functions list include hello-world-python-dev-hello
 12. Invoke the function using command line (serverless)
 * sls invoke -f hello -l
-* 
-* 
+13. Deploy function function only
+```
+sls deploy -v function hello
+sls invoke -f hello -l
+```
 
 ## IAM (Identity Access Management)
 1. Select service: IAM
