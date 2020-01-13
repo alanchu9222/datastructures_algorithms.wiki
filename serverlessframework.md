@@ -104,9 +104,7 @@ sls invoke -f hello -l
 ```
 sls logs -f hello -t
 ```
-5.
-6.
-7.
+* -t for tail - it means continuous reading 
 
 ## SNS
 ## Cognito
