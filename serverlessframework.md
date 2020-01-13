@@ -20,8 +20,6 @@ serverless config credentials --provider aws --key XXX --secret YYY --profile se
 4. Download credentials to the machine
 5. Setup Serverless to use these credentials
 
-
-
 # AWS Services (Standard Operating Procedure)
 ## AWS Lambda
 1. Select Service: AWS Lambda
@@ -81,7 +79,10 @@ sls deploy -v
 sls deploy -v function hello
 sls invoke -f hello -l
 ```
-
+14. Destroy the service
+```
+sls remove
+```
 ## IAM (Identity Access Management)
 1. Select service: IAM
 2. Click on users (Create a user)
