@@ -4,3 +4,4 @@
 ## Kinesis
 ## DynamoDB
 ## S3
+## IOT
