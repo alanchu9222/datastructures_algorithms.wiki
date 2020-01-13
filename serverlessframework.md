@@ -3,4 +3,4 @@
 ## API Gateway
 ## Kinesis
 ## DynamoDB
-##
+## S3
