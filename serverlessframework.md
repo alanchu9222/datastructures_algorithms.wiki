@@ -3,6 +3,24 @@
 2. Integrates with CI/CD tools
 3. Cloudformation support
 
+
+## VPC
+1. Virtual Private Cloud 
+2. Private resources can be denied to the internet for enhanced security
+3. VPC = cloud = subnet1+subnet2+subnet3 (by region)
+4. Lambda function 
+5. Serverless.yml
+```
+provider:
+  vpc:
+    securityGroupIds:
+    - securityGroupId1
+    - securityGroupId2
+    subnetIds:
+    - subnetId1
+    - subnetId2
+```
+
 ## Installation of Serverless
 1. Install node, and AWS CLI (goto node website for latest. Node)
 ```
