@@ -83,8 +83,9 @@ sls invoke -f hello -l
 ```
 sls remove
 ```
-15. Allow any service to access lambda namespace
+15. Lambda function to access other services 
 * serverless.yml
+* IAM policy to enable lambda to access other services
 ```
 - Effect: "Allow"
   Action:
