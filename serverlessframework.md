@@ -130,6 +130,7 @@ iamRoleStatements:
 6. Download CSV: Access key id and secret access key
 
 ## API Gateway
+1. Configure dynamodb in serverless.yml
 ```
 service: serverless-rest-api-with-dynamodb
 
@@ -155,6 +156,50 @@ provider:
 * opt refers to the parameter passed in when executing the serverless at runtime
 * self:provider.stage is "dev" by default
 
+2. Tie lambda functions to the REST API
+```
+functions:
+  create:
+    handler: todos/create.create
+    events:
+      - http:
+          path: todos
+          method: post
+          cors: true
+
+  list:
+    handler: todos/list.list
+    events:
+      - http:
+          path: todos
+          method: get
+          cors: true
+
+  get:
+    handler: todos/get.get
+    events:
+      - http:
+          path: todos/{id}
+          method: get
+          cors: true
+
+  update:
+    handler: todos/update.update
+    events:
+      - http:
+          path: todos/{id}
+          method: put
+          cors: true
+
+  delete:
+    handler: todos/delete.delete
+    events:
+      - http:
+          path: todos/{id}
+          method: delete
+          cors: true
+
+```
 ## Kinesis
 ## DynamoDB
 ## S3
