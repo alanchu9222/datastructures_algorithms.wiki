@@ -14,12 +14,13 @@
 provider:
   vpc:
     securityGroupIds:
-    - securityGroupId1
-    - securityGroupId2
+      - securityGroupId1
+      - securityGroupId2
     subnetIds:
-    - subnetId1
-    - subnetId2
+      - subnetId1
+      - subnetId2
 ```
+* Yml: hyphen means an element in the array
 
 ## Installation of Serverless
 1. Install node, and AWS CLI (goto node website for latest. Node)
