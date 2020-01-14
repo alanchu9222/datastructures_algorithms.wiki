@@ -83,6 +83,15 @@ sls invoke -f hello -l
 ```
 sls remove
 ```
+15. Allow any service to access lambda namespace
+* serverless.yml
+```
+- Effect: "Allow"
+  Action:
+    - "Lambda:*"
+  Resource:
+    - "*"
+```
 ## IAM (Identity Access Management)
 1. Select service: IAM
 2. Click on users (Create a user)
