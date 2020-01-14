@@ -5,7 +5,7 @@
 
 # Example code for the Gateway API
 * https://github.com/serverless/examples
-* 
+* aws-node-rest-api-with-dynamodb
 
 ## VPC
 1. Virtual Private Cloud 
