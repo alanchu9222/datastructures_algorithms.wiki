@@ -17,3 +17,12 @@ brew cask install docker
 brew install kubectl
 brew cask install minikube
 ```
+7. Login to docker 
+```
+Login: alanchu9222
+Password: Level2 password
+```
+8. Verify Docker
+```
+docker -v
+```
