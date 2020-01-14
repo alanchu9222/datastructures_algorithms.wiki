@@ -42,3 +42,8 @@ Client Version: version.Info{Major:"1", Minor:"17", GitVersion:"v1.17.0", GitCom
 brew cask install java
 java version
 ```
+10. Check processes - Install processes
+```
+lsof -nP +c 15 | grep LISTEN
+kill -9 <pid>
+```
