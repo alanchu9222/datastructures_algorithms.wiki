@@ -221,6 +221,7 @@ resources:
           WriteCapacityUnits: 1
         TableName: ${self:provider.environment.DYNAMODB_TABLE}
 ```
+* Read/Write capacity = 1 means one read/write per second 
 ## Kinesis
 ## DynamoDB
 ## S3
