@@ -221,6 +221,8 @@ resources:
           WriteCapacityUnits: 1
         TableName: ${self:provider.environment.DYNAMODB_TABLE}
 ```
+* Read/Write capacity = 1 means one read/write per second 
+
 4. Examine the list function
 ```
 'use strict';
@@ -255,8 +257,14 @@ module.exports.list = (event, context, callback) => {
   });
 };
 ```
-
-* Read/Write capacity = 1 means one read/write per second 
+* The lambda must return a Json as a response
+```
+    // create a response
+    const response = {
+      statusCode: 200,
+      body: JSON.stringify(result.Items),
+    };
+```
 ## Kinesis
 ## DynamoDB
 ## S3
