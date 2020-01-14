@@ -87,6 +87,7 @@ sls remove
 * serverless.yml
 * IAM policy to enable lambda to access other services
 ```
+iamRoleStatements:
 - Effect: "Allow"
   Action:
     - "Lambda:*"
