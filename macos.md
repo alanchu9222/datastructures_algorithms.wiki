@@ -6,4 +6,14 @@
 ```
 open -na "Google Chrome" 
 ```
-5. 
+5. Install Homebrew
+```
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
+6. Install Docker
+```
+brew install bash-completion
+brew cask install docker
+brew install kubectl
+brew cask install minikube
+```
