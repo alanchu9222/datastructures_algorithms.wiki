@@ -21,6 +21,11 @@ provider:
       - subnetId2
 ```
 * Yml: hyphen means an element in the array
+6. AWS Console: service = VPC
+* View VPC. dashboard
+* Under subnets: there is a list of subnets
+* paste into yml file to substitute subnetId1 subnetId2
+* Under security groups, add security group : my-lambda-security-group
 
 ## Installation of Serverless
 1. Install node, and AWS CLI (goto node website for latest. Node)
