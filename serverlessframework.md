@@ -281,6 +281,10 @@ serverless deploy -v
 * Dashboard: Provisioned read/write capacity = 1
 * Table: serverless-rest-api-with-dynamodb-dev
 
+8. Testing API calls with Postman
+* DynamoDB Table: has one additional entry when one POST action has occurred (create Todo)
+* DynamoDB Table: has one additional entry when second POST action has occurred (create Todo)
+* DynamoDB Table: Returns a list when Get a list of ToDos
 
 ## Kinesis
 ## DynamoDB
