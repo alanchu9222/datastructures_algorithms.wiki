@@ -151,6 +151,9 @@ provider:
         - dynamodb:DeleteItem
       Resource: "arn:aws:dynamodb:${opt:region, self:provider.region}:*:table/${self:provider.environment.DYNAMODB_TABLE}"
 ```
+* ${self:service} = serverless-rest-api-with-dynamodb
+* opt refers to the parameter passed in when executing the serverless at runtime
+* self:provider.stage is "dev" by default
 
 ## Kinesis
 ## DynamoDB
