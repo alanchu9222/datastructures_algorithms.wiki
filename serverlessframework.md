@@ -265,6 +265,23 @@ module.exports.list = (event, context, callback) => {
       body: JSON.stringify(result.Items),
     };
 ```
+5. Deploy the service
+```
+serverless deploy -v
+```
+* Output:5 endpoints and five functions
+* Endpoints: POST, GET, GET, PUT, DELETE
+* Functions: create, list, get, update, delete
+6. Verify the deployment
+* AWS Console: Lambda functions: Look at the new functions
+* AWS Console: APIs: dev-serverless-rest-api-with-dynamodb
+* Click on resources: look at the available endpoints: DELETE, GET, OPTIONS, POST
+* For each one of those endpoints look at the data flow: the lambda function is displayed on the right hand side
+7. AWS Console: DynamoDB Dashboard
+* Dashboard: Provisioned read/write capacity = 1
+* Table: serverless-rest-api-with-dynamodb-dev
+
+
 ## Kinesis
 ## DynamoDB
 ## S3
