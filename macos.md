@@ -37,3 +37,8 @@ alanchu@lucas-mac aws-node-rest-api-with-dynamodb % kubectl version --client
 Client Version: version.Info{Major:"1", Minor:"17", GitVersion:"v1.17.0", GitCommit:"70132b0f130acc0bed193d9ba59dd186f0e634cf", GitTreeState:"clean", BuildDate:"2019-12-13T11:52:32Z", GoVersion:"go1.13.4", Compiler:"gc", Platform:"darwin/amd64"}
 
 ```
+9. Install Java on MacOS
+```
+brew cask install java
+java version
+```
