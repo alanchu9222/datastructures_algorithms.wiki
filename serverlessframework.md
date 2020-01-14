@@ -3,6 +3,9 @@
 2. Integrates with CI/CD tools
 3. Cloudformation support
 
+# Example code for the Gateway API
+* https://github.com/serverless/examples
+* 
 
 ## VPC
 1. Virtual Private Cloud 
