@@ -1,3 +1,8 @@
+# How to deploy production grade
+1. [Deploy Production Grade AWS](https://blog.gruntwork.io/how-to-build-an-end-to-end-production-grade-architecture-on-aws-part-2-4f6e5dc30100)
+2.
+3.
+
 # Serverless Framework 
 1. To help create, deploy, manage, debug lambda functions.
 2. Integrates with CI/CD tools
