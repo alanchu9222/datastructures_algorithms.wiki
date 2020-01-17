@@ -8,7 +8,7 @@ https://aesoponline.atlassian.net/secure/RapidBoard.jspa?rapidView=131&projectKe
 ```
 https://www.youtube.com/watch?v=7Q_YCaagA18
 ```
-3.
+3. Initial State: Ready for work
 
 # Setup
 
