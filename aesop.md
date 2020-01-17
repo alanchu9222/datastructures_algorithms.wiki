@@ -1,7 +1,11 @@
 # Process
 ### Setup SSH Keys in the github repo
 1. Check there are no SSH keys already setup [Setup SSH Keys](https://github.com/settings/keys)
-2. 
+2. Generate SSH key and configure GitHub [Generate SSH Key](https://help.github.com/en/enterprise/2.15/user/articles/adding-a-new-ssh-key-to-your-github-account)
+3. Clone the repo: using SSH not https
+```
+git clone git@github.com:aesop/federated-profile.git
+```
 
 ### Reviewing code
 1. Click on the pull request
