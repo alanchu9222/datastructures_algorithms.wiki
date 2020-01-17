@@ -1,8 +1,11 @@
+
 # How to deploy production grade
+0. Initial setup for AWS []()
 1. [Deploy Production Grade AWS](https://blog.gruntwork.io/how-to-build-an-end-to-end-production-grade-architecture-on-aws-part-2-4f6e5dc30100)
 2. [Running Docker EC2 instance from Batch](https://github.com/aesop/fps-etl/tree/wip/aws-batch-setup/infra#running-scripts-with-aws-batch)
 3. [Fetch and Run AWS](https://aws.amazon.com/blogs/compute/creating-a-simple-fetch-and-run-aws-batch-job/)
 4. [AWS and Terraform](https://hackernoon.com/introduction-to-aws-with-terraform-7a8daf261dc0)
+5. Why use swagger for creating APIs [Swagger](https://dev.to/dianamaltseva8/why-use-swagger-for-creating-and-documenting-apis-115l)
 
 # Serverless Framework 
 1. To help create, deploy, manage, debug lambda functions.
