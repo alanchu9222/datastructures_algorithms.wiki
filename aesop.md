@@ -3,12 +3,16 @@
 ```
 https://aesoponline.atlassian.net/secure/RapidBoard.jspa?rapidView=131&projectKey=FPS&selectedIssue=FPS-781
 ```
-2.
+2. Add a subtask to an existing Jira ticket
 3.
 
 
 # Database
+1. Clone github
+2. Perform steps prescribed by Ben Lomax
+```
 
+```
 
 # AWS Batch how to
 
