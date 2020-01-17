@@ -1,4 +1,9 @@
 # Process
+### Reviewing code
+1. Click on the pull request
+2. @Files Changed, insert comments, @Review Changes: set to approve
+3. @Conversation, look at changes approved: see the number of approvals completed
+
 ### Creating a new task
 1. Go to FPS kanban board
 ```
