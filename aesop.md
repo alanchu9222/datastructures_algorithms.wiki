@@ -1,4 +1,10 @@
 # Creating a new task
+1. Go to FPS kanban board
+```
+https://aesoponline.atlassian.net/secure/RapidBoard.jspa?rapidView=131&projectKey=FPS&selectedIssue=FPS-781
+```
+2.
+3.
 
 
 # Database
