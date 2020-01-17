@@ -1,4 +1,7 @@
 # Process
+### Setup SSH Keys in the github repo
+1. [Setup SSH Keys](https://github.com/settings/keys)
+
 ### Reviewing code
 1. Click on the pull request
 2. @Files Changed, insert comments, @Review Changes: set to approve
