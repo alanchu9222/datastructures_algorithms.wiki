@@ -1,4 +1,5 @@
-# Creating a new task
+# Process
+### Creating a new task
 1. Go to FPS kanban board
 ```
 https://aesoponline.atlassian.net/secure/RapidBoard.jspa?rapidView=131&projectKey=FPS&selectedIssue=FPS-781
@@ -6,20 +7,25 @@ https://aesoponline.atlassian.net/secure/RapidBoard.jspa?rapidView=131&projectKe
 2. Add a subtask to an existing Jira ticket
 3.
 
+# Setup
 
-# Database
+# Testing
+### Database
 1. Clone github
 2. Perform steps prescribed by Ben Lomax
 ```
 
 ```
 
-# AWS Batch how to
+### AWS Batch how to
 
 
 # Check access 
 1. github
 2. jira
+
+# Development
+
 
 # Todo
 1. Read about AWS batch
