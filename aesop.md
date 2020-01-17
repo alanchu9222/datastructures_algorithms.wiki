@@ -5,6 +5,9 @@
 https://aesoponline.atlassian.net/secure/RapidBoard.jspa?rapidView=131&projectKey=FPS&selectedIssue=FPS-781
 ```
 2. Add a subtask to an existing Jira ticket
+```
+https://www.youtube.com/watch?v=7Q_YCaagA18
+```
 3.
 
 # Setup
