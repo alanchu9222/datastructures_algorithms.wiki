@@ -1,6 +1,7 @@
 # Process
 ### Setup SSH Keys in the github repo
-1. [Setup SSH Keys](https://github.com/settings/keys)
+1. Check there are no SSH keys already setup [Setup SSH Keys](https://github.com/settings/keys)
+2. 
 
 ### Reviewing code
 1. Click on the pull request
